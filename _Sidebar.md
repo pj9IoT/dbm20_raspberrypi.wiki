@@ -16,6 +16,7 @@
 
 # Konzeption & Anwendungsidee
 
+* [Anforderungen](https://github.com/pjanouch/dbm20_raspberrypi/wiki/Anforderungen)
 * [Value Proposition Canvas](https://github.com/pjanouch/dbm20_raspberrypi/wiki/VPC)
 
 # Vorgehen (Prototyp & Implementierung)
