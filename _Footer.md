@@ -1,1 +1,1 @@
-Ich bin ein Platzhalter.
+<<Autoren hier eintragen>>
