@@ -1,1 +1,1 @@
-<<Autoren hier eintragen>>
+<< Autoren hier eintragen >>
