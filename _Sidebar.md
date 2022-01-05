@@ -6,13 +6,25 @@
 
 # Internet of Things
 
-*[Einbettung](https://github.com/pjanouch/dbm20_raspberrypi/wiki/Einbettung)
-*[IoT Kommunikation](https://github.com/pjanouch/dbm20_raspberrypi/wiki/IoT-Kommunikation)
-*[IoT Integration](https://github.com/pjanouch/dbm20_raspberrypi/wiki/IoT-Integration)
-*[Reactive Room](https://github.com/pjanouch/dbm20_raspberrypi/wiki/Reactive-Room)
-*[Zustandsdiagramme](https://github.com/pjanouch/dbm20_raspberrypi/wiki/Zustandsdiagramme)
-*[Design Prinzipien](https://github.com/pjanouch/dbm20_raspberrypi/wiki/Design-Prinzipien)
-*[Medienbrüche](https://github.com/pjanouch/dbm20_raspberrypi/wiki/Medienbrüche)
+* [Einbettung](https://github.com/pjanouch/dbm20_raspberrypi/wiki/Einbettung)
+* [IoT Kommunikation](https://github.com/pjanouch/dbm20_raspberrypi/wiki/IoT-Kommunikation)
+* [IoT Integration](https://github.com/pjanouch/dbm20_raspberrypi/wiki/IoT-Integration)
+* [Reactive Room](https://github.com/pjanouch/dbm20_raspberrypi/wiki/Reactive-Room)
+* [Zustandsdiagramme](https://github.com/pjanouch/dbm20_raspberrypi/wiki/Zustandsdiagramme)
+* [Design Prinzipien](https://github.com/pjanouch/dbm20_raspberrypi/wiki/Design-Prinzipien)
+* [Medienbrüche](https://github.com/pjanouch/dbm20_raspberrypi/wiki/Medienbrüche)
 
-# Konzeption
-*[Value Proposition Canvas](https://github.com/pjanouch/dbm20_raspberrypi/wiki/VPC)
+# Konzeption & Anwendungsidee
+
+* [Value Proposition Canvas](https://github.com/pjanouch/dbm20_raspberrypi/wiki/VPC)
+
+# Vorgehen (Prototyp & Implementierung)
+
+* [Iteration 1](https://github.com/pjanouch/dbm20_raspberrypi/wiki/Iteration-1)
+* [Iteration 2](https://github.com/pjanouch/dbm20_raspberrypi/wiki/Iteration-2)
+
+# Materialien
+
+* [Code](https://github.com/pjanouch/dbm20_raspberrypi/wiki/Code)
+* [Video](https://github.com/pjanouch/dbm20_raspberrypi/wiki/Video)
+* [Foliensatz](https://github.com/pjanouch/dbm20_raspberrypi/wiki/Foliensatz)
