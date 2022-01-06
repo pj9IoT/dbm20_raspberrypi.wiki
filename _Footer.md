@@ -1,0 +1,1 @@
+/Users/jonasschweizer/Desktop/IoTHHZ - Netzwerk Overview.jpg
