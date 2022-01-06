@@ -1,1 +1,1 @@
-<< Autoren hier eintragen >>
+Jonas Schweizer
