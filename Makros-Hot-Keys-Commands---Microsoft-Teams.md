@@ -32,3 +32,5 @@ Call a phone number or Teams contact.
 Set your status to do not disturb.
 
 3.) Enter auslösen, der Status wurde eingestellt.
+
+Vielleicht ebenfalls nützlich: https://www.hackster.io/maexbert/teams-presence-for-raspberry-pi-d2a63c
