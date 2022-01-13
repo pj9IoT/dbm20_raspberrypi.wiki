@@ -8,6 +8,7 @@ https://support.microsoft.com/en-us/office/use-commands-in-teams-88f61508-284d-4
 
 ## Hier ein Ansatz, um den Status in Teams mithilfe des Raspberry PI zu verändern:
 1.) Drücke STRG+E (Windows) oder Command+E (Mac), um die Suchleiste in Teams zu öffnen
+
 2.) Eines der folgenden Commands auslösen, je nachdem welche Taste auf dem PI gedrückt wird:
 
 /available
