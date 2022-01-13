@@ -18,6 +18,7 @@
 
 * [Anforderungen](https://github.com/pjanouch/dbm20_raspberrypi/wiki/Anforderungen)
 * [Value Proposition Canvas](https://github.com/pjanouch/dbm20_raspberrypi/wiki/VPC)
+* [Makros/Hot Keys/Commands for MS Teams (set state)](https://github.com/pj9IoT/dbm20_raspberrypi/wiki/Makros-Hot-Keys-Commands---Microsoft-Teams)
 
 # Vorgehen (Prototyp & Implementierung)
 
