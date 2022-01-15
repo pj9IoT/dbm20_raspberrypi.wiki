@@ -12,7 +12,7 @@ Sobald Der Raspberry Pi mit Strom versorgt ist, startet das Skript und ein Pixel
 * Joystick nach unten: Die Person ist nicht verfügbar (Abwesenheit). Auf dem Display erscheint die Laufschrift "Good Bye", anschließend leuchet das Display rot. Aktionen wie die Überwachung des Wasserhaushalts und der Luftqualität werden nicht durchgeführt.
 
 Der Zustand kann jederzeit gewechselt werden, indem der Joystick in eine andere Richtung betätigt wird. 
-
+Für die Erinnerung an Lüften und Trinken gibt es jeweils feste Zeitintervalle. Nach Ablauf des Lüfterinnerungs-Intervalls zeigt das Display einen traurigen Smiley, gefolgt von der Laufschrift "Air!" an. Möchte man der Lüfterinnerung folgen, kann mit Betätigen des Joystick nach rechts der Lüft-Countdown (5 Minuten) gestartet werden. Nach dem Lüft-Countdown 
 
 ## Eingesetzte Technologien und Services und deren Zusammenspiel 
 
