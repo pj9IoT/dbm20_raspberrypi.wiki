@@ -22,7 +22,7 @@
 
 # Vorgehen (Prototyp & Implementierung)
 
-* [Iteration 1](https://github.com/pjanouch/dbm20_raspberrypi/wiki/Iteration-1)
+* [Konzept](https://github.com/pj9IoT/dbm20_raspberrypi/wiki/Konzept)
 * [Iteration 2](https://github.com/pjanouch/dbm20_raspberrypi/wiki/Iteration-2)
 
 # Materialien
