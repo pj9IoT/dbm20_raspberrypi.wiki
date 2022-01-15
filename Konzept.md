@@ -10,7 +10,8 @@ Sobald Der Raspberry Pi mit Strom versorgt ist, startet das Skript und ein Pixel
 * Joystick nach oben: Die Person ist verfügbar. Auf dem Display erscheint eine Laufschrift "Hello", anschließend leuchtet das Display grün. Aktionen wie die Überwachung des Wasserhaushalts und der Luftqualität werden gestartet. 
 * Joystick nach rechts: Die Person ist nicht verfügbar (Pause). Auf dem Display erscheint die Laufschrift "Break", anschließend leuchtet das Display gelb. Aktionen wie die Überwachung des Wasserhaushalts und der Luftqualität werden nicht durchgeführt. 
 * Joystick nach unten: Die Person ist nicht verfügbar (Abwesenheit). Auf dem Display erscheint die Laufschrift "Good Bye", anschließend leuchet das Display rot. Aktionen wie die Überwachung des Wasserhaushalts und der Luftqualität werden nicht durchgeführt.
-Der Zustand kann jederzeit gewechelt werden.
+
+Der Zustand kann jederzeit gewechselt werden, indem der Joystick in eine andere Richtung betätigt wird. 
 
 
 ## Eingesetzte Technologien und Services und deren Zusammenspiel 
