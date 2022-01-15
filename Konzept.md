@@ -11,8 +11,15 @@ Sobald Der Raspberry Pi mit Strom versorgt ist, startet das Skript und ein Pixel
 * Joystick nach rechts: Die Person ist nicht verfügbar (Pause). Auf dem Display erscheint die Laufschrift "Break", anschließend leuchtet das Display gelb. Aktionen wie die Überwachung des Wasserhaushalts und der Luftqualität werden nicht durchgeführt. 
 * Joystick nach unten: Die Person ist nicht verfügbar (Abwesenheit). Auf dem Display erscheint die Laufschrift "Good Bye", anschließend leuchet das Display rot. Aktionen wie die Überwachung des Wasserhaushalts und der Luftqualität werden nicht durchgeführt.
 
-Der Zustand kann jederzeit gewechselt werden, indem der Joystick in eine andere Richtung betätigt wird. 
-Für die Erinnerung an Lüften und Trinken gibt es jeweils feste Zeitintervalle. Nach Ablauf des Lüfterinnerungs-Intervalls zeigt das Display einen traurigen Smiley, gefolgt von der Laufschrift "Air!" an. Möchte man der Lüfterinnerung folgen, kann mit Betätigen des Joystick nach rechts der Lüft-Countdown (5 Minuten) gestartet werden. Nach dem Lüft-Countdown 
+Der Zustand kann jederzeit gewechselt werden, indem der Joystick in eine andere Richtung betätigt wird.
+ 
+Für die Erinnerung an Lüften und Trinken gibt es jeweils feste Zeitintervalle. Nach Ablauf des Lüfterinnerungs-Intervalls blinkt das Display rot, zeigt eine Laufschrift "AIR!" an und zeigt anschließend einen traurigen Smiley. Möchte man der Lüfterinnerung folgen, kann mit Betätigen des Joystick nach rechts der Lüft-Countdown (5 Minuten) gestartet werden. Nach dem Lüft-Countdown wird das Display blau, zeigt die Laufschrift "Airing completed" and und einen lachenden Smiley. Der Lüft-Countdown wird erneut gestartet. 
+Möchte man der Lüfterinnerung nicht folgen, betätigt man den Joystick nach links. Damit wird die Lüfterinnerung ignoriert und eine Laufschrift "Ignore" angezeigt. Der Lüft-Countdown wird erneut gestartet. 
+
+Die Trink-Erinnerung verläuft ähnlich. Nach Ablauf des Trink-Intervalls blinkt das Display rot, gefolgt von einer Laufschrift "DRINK!" und einem traurigen Smiley. Mit Betätigen des Joysticks nach links kann der Alarm ignoriert werden, es erscheint die Laufschrift "Ignore". Wird der Joystick nach rechts betätigt, erscheint die Laufschrift "Drink". und ein lachender Smiley wird angezeigt. 
+In beiden Fällen wird das Trinkerinnerungs-Intervall zurückgesetzt. 
+
+Bei der Kontrolle der Lufqualität wird zusätzlich die Luftfeuchtigkeit gemessen. Wenn eine Luftfeuchtigkeit von 60% überschritten wird, wird der Anwender ebenfalls zum Lüften aufgefordert. Der Alarm und die Bedienung verläuft dabei identisch zum regelmäßigen Lüft-Alarm.
 
 ## Eingesetzte Technologien und Services und deren Zusammenspiel 
 
