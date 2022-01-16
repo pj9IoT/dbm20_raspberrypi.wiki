@@ -1,7 +1,7 @@
 
 
 **Responsibilities:**
-* Philip Janouch: Video, GitHub, Experimentation & Exploration, Exploration Test Setup, MVP
+* Philip Janouch: GitHub, Experimentation & Exploration, Exploration Test Setup, MVP
 * Catherine Tuschak: Video Edit, Elevator Pitch
 * Jonas Schweizer: Video Design, Communication Behavior
 * Gereon Nürnberger: GitHub 
