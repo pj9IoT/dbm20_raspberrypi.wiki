@@ -1,1 +1,7 @@
-Lorem ipsum
+We used the Value Proposition Canvas Model to gain a deeper understanding of the customer group. Based on the customer profile we found out what the jobs, pains and gains are. Now we want to describe how we can find ways to improve and increase satisfaction in the employee's everyday life. This helps to focus the product on the customer and deliver a service which is adjusted to the customer needs completely. We are convinced that our smart office solutions 'Helpy' can assist in all sorts of situations in the workplace with only little effort required by the employee.
+
+VPC einfügen  ​
+
+
+**References:**
+1. Osterwalder, Alexander; Pigneur, Yves; Clark, Tim (2010): Business model generation. A handbook for visionaries, game changers, and challengers
