@@ -1,4 +1,4 @@
-Welcome to Helpy - the smart office solution!
+****Welcome to Helpy - the smart office solution!****
 
 Within the scope of our Master's program 'Digital Business Management' we took the course "Internet of Things" (IoT). We were offered a tweo day hackathon to enhance our understanding and learnings in IoT. The goal was to apply the course content hands-on in a group project in the fields of 'IoT reactive office'.
 
