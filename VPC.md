@@ -3,5 +3,7 @@ We used the Value Proposition Canvas Model to gain a deeper understanding of the
 ![VPC](https://user-images.githubusercontent.com/97826367/149738275-e6a59b2a-87ff-4cd5-bf44-ad7e3e8d644a.PNG)​
 
 
+
 **References:**
-1. Osterwalder, Alexander; Pigneur, Yves; Clark, Tim (2010): Business model generation. A handbook for visionaries, game changers, and challengers
+
+Osterwalder, Alexander; Pigneur, Yves; Clark, Tim (2010): Business model generation. A handbook for visionaries, game changers, and challengers
