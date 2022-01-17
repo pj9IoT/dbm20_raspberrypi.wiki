@@ -30,13 +30,13 @@ The fitting of our solution was checked with regards to these design principles 
 
 ### **Manual override:**
 
-* Ventilation reminder: the user can choose to accept (Joystick right - countdown starts) or ignore (Joystick left - ignore) the reminder 
-* Drinking reminder: the user can choose to accept (Joystick right - start drinking) or ignore (Joystick left - ignore) the reminder
-* Availability status: the status can be changed manually by the user via the Joystick
+* 💨 Ventilation reminder: the user can choose to accept (Joystick right - countdown starts) or ignore (Joystick left - ignore) the reminder 
+* 🚦 Availability status: the status can be changed manually by the user via the Joystick
+* 💧 Drinking reminder: the user can choose to accept (Joystick right - start drinking) or ignore (Joystick left - ignore) the reminder
 
 ### **Feedback:**
 
 Every action is followed by a visible feedback. 
-* Ventilation reminder: visible countdown in numbers from descending 5 to 0 displayed, :smile: displayed when countdown is over
-* Availability status: red light = absent, green light = available, yellow light = break
-* Drinking reminder: smiley :smile: displayed when drinking completed 
+* 💨 Ventilation reminder: visible countdown in numbers from descending 5 to 0 displayed, 😃 displayed when countdown is over
+* 🚦 Availability status: red light = absent, green light = available, yellow light = break
+* 💧 Drinking reminder: 😃 displayed when drinking completed 
