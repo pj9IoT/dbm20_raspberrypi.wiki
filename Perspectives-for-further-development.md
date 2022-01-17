@@ -34,3 +34,15 @@ Since there is no shortcut for the available state in Teams, the state has to be
 
 https://support.microsoft.com/en-us/office/use-commands-in-teams-88f61508-284d-417f-a53d-9e082164050b
 
+### Command to set the state:
+
+_/available_ - Set your status to available.
+
+_/away_ - Set your status to away.
+
+_/busy_ - Set your status to busy.
+
+_/call_ - Call a phone number or Teams contact.
+
+_/dnd_ - Set your status to do not disturb.
+
