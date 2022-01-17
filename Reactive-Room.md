@@ -10,7 +10,7 @@ The office is equipped with sensors which measure and provide data. The office a
 * Updating availibilty status ​by Joystick actions 
 
 ## The _Helpy_ techonolgy:
-* ​Sensors: air humidity, Joystick
+* ​Sensors: air humidity sensor, Joystick
 * Actor: LED display
 
 ## The _Helpy_ rules system:
