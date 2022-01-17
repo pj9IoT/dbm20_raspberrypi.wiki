@@ -15,6 +15,10 @@ Our SSH connection via IP is realized between the SSH server (Computer as local 
 
 **Operating mode:**
 
+
+
+The operationg mode of this smart office solution is infrastructure-orientated, where the Raspberry Pi's are connected to a local network, representing the access point for communication, subsribing and publishing, with the MQTT broker via MQTT protocol. In case the Raspberry Pi's as smart objects could communicate directly with each other, access points like connection to local networks via Wifi would not be required. Mobile devises can change local networks for communiction with the MQTT Broker at any time. 
+
 **Physical properties:**
 
 
