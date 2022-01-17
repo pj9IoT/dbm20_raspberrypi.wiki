@@ -2,7 +2,7 @@
 
 From an abstract perspective the logic of IoT business models can be summarized to a simple formula: The Internet of Things-Products-Services Logic. The value of an IoT solution is achieved by merging a physical product with a digital service. In this way media disruptions can be avoided.
 
-A media disruption occurs when data needs to be transferred between systems manually during. This can worsen the data quality due to errors and slow down the process due to amount of time for data transfer. This can be greatly reduced by digital systems.
+A media disruption occurs when data needs to be transferred between systems manually. This can worsen the data quality due to errors and slow down the process due to amount of time for data transfer. This can be reduced by digital systems.
 
 In IoT, the combination of thing-based functions and IT-based services are combined to create a hybrid construct. By this way IoT bridges the gap between the physical and the digital world. 
 
@@ -10,7 +10,7 @@ In the following we call it the "Fleisch Formula", according to Elgar Fleisch.
 
 ![FleischFormel](https://user-images.githubusercontent.com/96056780/149774766-04f2b85c-e62b-44d5-bbd9-fa865fe75e2d.png)
 
-_The Internet of Things‐Products‐Services Logic, Page 8_
+_Digital Business Management, Module IoT, The Internet of Things‐Products‐Services Logic, Page 8_
 
 ## Implementation @_Helpy_
 
