@@ -24,4 +24,3 @@ The operationg mode of this smart office solution is infrastructure-orientated, 
 
 
 
-
