@@ -7,7 +7,7 @@
 # Internet of Things
 
 * [Einbettung](https://github.com/pjanouch/dbm20_raspberrypi/wiki/Einbettung)
-* [IoT Kommunikation](https://github.com/pjanouch/dbm20_raspberrypi/wiki/IoT-Kommunikation)
+* [IoT Communication](https://github.com/pjanouch/dbm20_raspberrypi/wiki/IoT-Kommunikation)
 * [IoT Integration](https://github.com/pjanouch/dbm20_raspberrypi/wiki/IoT-Integration)
 * [Reactive Room](https://github.com/pjanouch/dbm20_raspberrypi/wiki/Reactive-Room)
 * [Zustandsdiagramme](https://github.com/pjanouch/dbm20_raspberrypi/wiki/Zustandsdiagramme)
