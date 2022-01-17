@@ -19,7 +19,7 @@ We observed the following **three design principles** during the development of 
 
 The fitting of our solution was checked with regards to these design principles in the evaluation phase.
 
-*Our implemenation _Helpy_:* 
+# **Our implemenation _Helpy_:**
 
 **Invisibility:**
 * Sensors measuring air quality in the background 
