@@ -4,7 +4,7 @@ Elevator pitch is an expression used to describe a brief speech that outlines an
 
 Project: **_Helpy_** - smart office solution
 
-### References:
-Raspberry pi - Free brands and logotypes icons (flaticon.com)
+**References:**
+> Raspberry pi - Free brands and logotypes icons (flaticon.com)
 
-simpleshow.com
+> simpleshow.com
