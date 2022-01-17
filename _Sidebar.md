@@ -3,6 +3,7 @@
 * [Home](https://github.com/pjanouch/dbm20_raspberrypi/wiki/Home)
 * [Introduction](https://github.com/pjanouch/dbm20_raspberrypi/wiki/Introduction)
 * [Team & Responsibilities](https://github.com/pjanouch/dbm20_raspberrypi/wiki/Team-&-Responsibilities)
+* [XYZ](https://github.com/pj9IoT/dbm20_raspberrypi/wiki/XYZ)
 
 # Internet of Things
 
