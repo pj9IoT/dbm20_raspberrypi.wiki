@@ -1,9 +1,10 @@
-From an abstract perspective the logic of IoT business models can be summarized to a simple formula: The Internet of Things-Products-Services Logic. The value of an IoT solution is achieved by merging a physical product with a digital service.  In the following we call it "The Fleisch Formula", according to Elgar Fleisch. 
+## In Theory
 
-### Media Disruptions
-A media disruption occurs when data is entered manually during information processing and an error occurs. In addition, manual data entry requires a considerable amount of time, which can be greatly reduced by digital systems. Media disruptions slow down the processing of data and worsen the data quality.
+From an abstract perspective the logic of IoT business models can be summarized to a simple formula: The Internet of Things-Products-Services Logic. The value of an IoT solution is achieved by merging a physical product with a digital service. In this way media disruptions can be avoided.
 
-The use of digital business models is becoming more and more relevant for traditional physical industries. In IoT, these two characteristics are combined to create a hybrid construct. In the value creation levels, it can be seen that a large number of IoT elements can be involved in such a hybrid product. IoT bridges the gap between the physical and the digital world.
+A media disruption occurs when data needs to be transferred between systems manually during. This can worsen the data quality due to errors and slow down the process due to amount of time for data transfer. This can be greatly reduced by digital systems.
+
+In IoT, the combination of Thing-based functions and IT-based services are combined to create a hybrid construct. In the value creation levels, it can be seen that a large number of IoT elements can be involved in such a hybrid product. IoT bridges the gap between the physical and the digital world.In the following we call it "The Fleisch Formula", according to Elgar Fleisch. 
 
 ![Fleisch Formular](https://user-images.githubusercontent.com/97826367/149761133-bb989224-1d46-40ad-8c5f-992df813c645.PNG)
 
