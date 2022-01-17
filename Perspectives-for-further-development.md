@@ -1,1 +1,36 @@
-Lorem ipsum
+# MQTT (Jonas)
+
+# Setting the available state in teams via shortcuts/commands 
+
+Another perspective for our MVP "Helpy" could be the implementation of setting available states directly in MS Teams dependent on actions and events triggered by the real environment of the thing (e.g. automated setting of the available state to "do not disturb" while the Raspberry PI is rotated 180 degrees or automated setting of the available state to "away" for 15/20 minutes after a period of 60 minutes for a break (perhaps with an alarm, which is ended by a choice between "I need a break" setting the state to "away" or "I don't need a break" resetting the 60 minute countdown.
+
+This idea could be realized via an MS Teams API or by automated controlling of the MS Teams GUI via shortcuts and commands. 
+
+The second approach could be implemented as follows (each step represents an action run by the code to control the MS Teams GUI):
+
+1.) Press STRG+E (Windows) or Command+E (Mac), to open the search bar in Teams. 
+
+2.) Trigger one of the following commands, depending on action/event in the real environment/on the Raspberry PI:
+
+_/available_ - Set your status to available.
+
+_/away_ - Set your status to away.
+
+_/busy_ - Set your status to busy.
+
+_/call_ - Call a phone number or Teams contact.
+
+_/dnd_ - Set your status to do not disturb.
+
+3.) Hit Enter, the state will be set in Teams.
+
+## Shortcuts for MS Teams:
+
+https://support.microsoft.com/de-de/office/tastenkombinationen-für-microsoft-teams-2e8e2a70-e8d8-4a19-949b-4c36dd5292d2
+
+Since there is no shortcut for the available state in Teams, the state has to be set via commands.
+
+## Commands for MS Teams
+
+https://support.microsoft.com/en-us/office/use-commands-in-teams-88f61508-284d-417f-a53d-9e082164050b
+
