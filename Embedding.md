@@ -12,10 +12,20 @@ The objects in the IoT become smart objects by embedding computers or sensors ca
 
 ## Embedding in the Helpy MVP
 
+
+
+## Embedding in a thing affecting the routine 
+in ein Ding im Zusammenhang mit den Routinen. 
+
 **Reactive Environment**
-In general a reactive environment describes some sort of smart environment! Smart Environments  consist of a certain space which got enhanced by embedded systems like sensors and other smart objects, connected via a network. Users in reactive environment have the possibility to define actions on which smart objects are going to react. 
 
-## Einbettung in ein Ding im Zusammenhang mit den Routinen. 
+Smart Environments  consist of a certain space which got enhanced by embedded systems like sensors and other smart objects, connected via a network. Users in reactive environment have the possibility to define actions on which smart objects are going to react. 
+**Perspective**
 
-> Können Sie eine Einbettung in ein Ding im Zusammenhang mit den Routinen skizzieren?
+***
+
+**Sources**
+
+* Barnaghi, P., Sheth, A., & Henson, C. (2013). From Data to Actionable Knowledge: Big Data Challenges in the Web of Things [Guest Editors’ Introduction]. IEEE Intelligent Systems, 28(6), 6–11. https://doi.org/10.1109/MIS.2013.142
+* Mattern, F., & Floerkemeier, C. (2010). From the Internet of Computers to the Internet of Things. In K. Sachs, I. Petrov, & P. Guerrero (Hrsg.), From Active Data Management to Event-Based Systems and More (Bd. 6462, S. 242–259). Springer Berlin Heidelberg. https://doi.org/10.1007/978-3-642-17226-7_15
 
