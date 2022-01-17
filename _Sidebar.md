@@ -26,6 +26,7 @@
 * [Concept](https://github.com/pj9IoT/dbm20_raspberrypi/wiki/Concept)
 * [Iteration 1](https://github.com/pjanouch/dbm20_raspberrypi/wiki/Iteration-1)
 * [Iteration 2](https://github.com/pj9IoT/dbm20_raspberrypi/wiki/Iteration-2)
+* [Iteration 3](https://github.com/pj9IoT/dbm20_raspberrypi/wiki/Iteration-3)
 
 # Materials
 
