@@ -6,4 +6,4 @@ The user-centered IoT solution minimum viable product (MVP) is created for a sma
 
 Our smart office solution _Helpy_ is supporting us with this approach.
 
-![raspberry-pi_mitgesicht](https://user-images.githubusercontent.com/97826367/149735754-d165402f-b8b5-49b3-9584-f783d0c1b390.png)
+![raspberry-pi_mitgesicht_klein](https://user-images.githubusercontent.com/97826367/149768492-1f5448ce-93de-4f97-ab6d-912df8d222e7.png)
