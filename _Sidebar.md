@@ -6,28 +6,28 @@
 
 # Internet of Things
 
-* [Einbettung](https://github.com/pjanouch/dbm20_raspberrypi/wiki/Einbettung)
-* [IoT Communication](https://github.com/pjanouch/dbm20_raspberrypi/wiki/IoT-Kommunikation)
+* [Embedding](https://github.com/pjanouch/dbm20_raspberrypi/wiki/Embedding)
+* [IoT Communication](https://github.com/pjanouch/dbm20_raspberrypi/wiki/IoT-Communication)
 * [IoT Integration](https://github.com/pjanouch/dbm20_raspberrypi/wiki/IoT-Integration)
 * [Reactive Room](https://github.com/pjanouch/dbm20_raspberrypi/wiki/Reactive-Room)
-* [Zustandsdiagramme](https://github.com/pjanouch/dbm20_raspberrypi/wiki/Zustandsdiagramme)
-* [Design Prinzipien](https://github.com/pjanouch/dbm20_raspberrypi/wiki/Design-Prinzipien)
-* [Medienbrüche](https://github.com/pjanouch/dbm20_raspberrypi/wiki/Medienbrüche)
+* [State diagrams](https://github.com/pjanouch/dbm20_raspberrypi/wiki/State-Diagram)
+* [Design Principles](https://github.com/pjanouch/dbm20_raspberrypi/wiki/Design-Principles)
+* [Media Breaks](https://github.com/pjanouch/dbm20_raspberrypi/wiki/Media-Breakts)
 
-# Konzeption & Anwendungsidee
+# Concept & Idea
 
-* [Anforderungen](https://github.com/pjanouch/dbm20_raspberrypi/wiki/Anforderungen)
+* [Requirements](https://github.com/pjanouch/dbm20_raspberrypi/wiki/Requirements)
 * [Value Proposition Canvas](https://github.com/pjanouch/dbm20_raspberrypi/wiki/VPC)
 * [Elevator Pitch](https://github.com/pj9IoT/dbm20_raspberrypi/wiki/Elevator-Pitch)
 * [Makros/Hot Keys/Commands for MS Teams (set state)](https://github.com/pj9IoT/dbm20_raspberrypi/wiki/Makros-Hot-Keys-Commands---Microsoft-Teams)
 
-# Vorgehen (Prototyp & Implementierung)
+# Process (Prototype & Implementation)
 
-* [Concept](https://github.com/pj9IoT/dbm20_raspberrypi/wiki/Konzept)
+* [Concept](https://github.com/pj9IoT/dbm20_raspberrypi/wiki/Concept)
 * [Iteration 2](https://github.com/pjanouch/dbm20_raspberrypi/wiki/Iteration-2)
 
-# Materialien
+# Materials
 
 * [Code](https://github.com/pjanouch/dbm20_raspberrypi/wiki/Code)
 * [Video](https://github.com/pjanouch/dbm20_raspberrypi/wiki/Video)
-* [Documentation](https://github.com/pjanouch/dbm20_raspberrypi/wiki/Foliensatz)
+* [Presentation](https://github.com/pjanouch/dbm20_raspberrypi/wiki/Presentation)
