@@ -3,7 +3,6 @@
 * [Home](https://github.com/pjanouch/dbm20_raspberrypi/wiki/Home)
 * [Introduction](https://github.com/pjanouch/dbm20_raspberrypi/wiki/Introduction)
 * [Team & Responsibilities](https://github.com/pjanouch/dbm20_raspberrypi/wiki/Team-&-Responsibilities)
-* [XYZ](https://github.com/pj9IoT/dbm20_raspberrypi/wiki/XYZ)
 
 # Internet of Things
 
@@ -19,15 +18,16 @@
 
 * [Anforderungen](https://github.com/pjanouch/dbm20_raspberrypi/wiki/Anforderungen)
 * [Value Proposition Canvas](https://github.com/pjanouch/dbm20_raspberrypi/wiki/VPC)
+* [Elevator Pitch](https://github.com/pj9IoT/dbm20_raspberrypi/wiki/Elevator-Pitch)
 * [Makros/Hot Keys/Commands for MS Teams (set state)](https://github.com/pj9IoT/dbm20_raspberrypi/wiki/Makros-Hot-Keys-Commands---Microsoft-Teams)
 
 # Vorgehen (Prototyp & Implementierung)
 
-* [Konzept](https://github.com/pj9IoT/dbm20_raspberrypi/wiki/Konzept)
+* [Concept](https://github.com/pj9IoT/dbm20_raspberrypi/wiki/Konzept)
 * [Iteration 2](https://github.com/pjanouch/dbm20_raspberrypi/wiki/Iteration-2)
 
 # Materialien
 
 * [Code](https://github.com/pjanouch/dbm20_raspberrypi/wiki/Code)
 * [Video](https://github.com/pjanouch/dbm20_raspberrypi/wiki/Video)
-* [Foliensatz](https://github.com/pjanouch/dbm20_raspberrypi/wiki/Foliensatz)
+* [Documentation](https://github.com/pjanouch/dbm20_raspberrypi/wiki/Foliensatz)
