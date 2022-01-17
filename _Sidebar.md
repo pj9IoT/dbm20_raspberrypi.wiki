@@ -15,7 +15,7 @@
 
 # Concept & Idea
 
-* [Requirements](https://github.com/pjanouch/dbm20_raspberrypi/wiki/Requirements)
+* [MVP](https://github.com/pjanouch/dbm20_raspberrypi/wiki/MVP)
 * [Personas](https://github.com/pjanouch/dbm20_raspberrypi/wiki/Personas)
 * [Value Proposition Canvas](https://github.com/pjanouch/dbm20_raspberrypi/wiki/VPC)
 * [Elevator Pitch](https://github.com/pj9IoT/dbm20_raspberrypi/wiki/Elevator-Pitch)
