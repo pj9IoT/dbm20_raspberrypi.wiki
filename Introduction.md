@@ -4,6 +4,6 @@ Within the scope of our Master's program 'Digital Business Management' we took t
 
 The user-centered IoT solution minimum viable product (MVP) is created for a smart office solution. We took the IoT design principles as well as the IoT product-service logic of Elgar Fleisch into account and documented all project findings and results in this repository.
 
-Our smart office solution Helpy is supporting us with this approach.
+Our smart office solution _Helpy_ is supporting us with this approach.
 
 ![raspberry-pi_mitgesicht](https://user-images.githubusercontent.com/97826367/149735754-d165402f-b8b5-49b3-9584-f783d0c1b390.png)
