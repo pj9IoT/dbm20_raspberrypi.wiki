@@ -9,7 +9,7 @@ Bootstrapping:
 The development team furthermore decided to divide the development process into 3 iterations.
 
 
-## Eingesetzte Technologien und Services und deren Zusammenspiel
+## Eingesetzte Technologien und Services und deren Zusammenspiel --> Philip
 
 * installieren/aufsetzen des Pi + Sense Hat
 * Verbindung herstellen (LAN Kabel, später WiFi)
