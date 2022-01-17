@@ -16,7 +16,7 @@ Source graphic: _Digital Business Management, Module IoT, The Internet of Things
 
 In order to this knowledge, we created _Helpy_ - the smart office solution. According to the Fleisch Formula, we created following product-service-logic for our IoT product - _Helpy_.
 
-![FleischFormel_Helpy](https://user-images.githubusercontent.com/96056780/149779838-dcb54013-e8f4-4b38-beeb-ef5acf17d044.png)
+![FleischFormel_Helpy+Explenation](https://user-images.githubusercontent.com/96056780/149791091-37a1ad32-a623-4850-b1d0-cc10c00f9c59.png)
 
 ### Main media disruptions fixed by _Helpy_:
 * Availability status is immediately visible via LED signs according to predefined color logic 
