@@ -13,14 +13,14 @@ Drinking / Ventilation regularly by a time based reminder
 Updating availibilty status ​by Joystick actions
 
 ## MVP:
-* Status Information   ​
-Steering with Joystick​
-Output of color logics depending on status​
+### Status Information   ​
+* Steering with Joystick​
+* Output of color logics depending on status​
 
-* Reminding function for drinking
-Time based reminder, Output of color logics, smiley and text depending​ on status​
+### Reminding function for drinking
+* Time based reminder, smiley and text​
 
-* Reminding function for good air quality​
-Air humidity ideal between 40-60%​
-Ventialte when > 68%/< 43%​
-Show countdown of 5 minutes
+### Reminding function for good air quality​
+* Air humidity ideal between 40-60%​
+* Ventialte when > 68%/< 43%​
+* Show countdown of 5 minutes
