@@ -10,12 +10,6 @@ As computers are getting cheaper, more performant and smaller in very short inte
 
 The objects in the IoT become smart objects by embedding computers or sensors capturing the environment of the object and interactions with the object, while the objects are still fully recognizable and usable in their original purpose. The embedded computers enable the use of internet services, connecting the thing with the internet, other things and people. Therefore, the embedding takes not only place in the object itself but also highly effects routines in the use of the object.
 
-**Sources**
-
-* Barnaghi, P., Sheth, A., & Henson, C. (2013). From Data to Actionable Knowledge: Big Data Challenges in the Web of Things [Guest Editors’ Introduction]. IEEE Intelligent Systems, 28(6), 6–11. https://doi.org/10.1109/MIS.2013.142
-* Mattern, F., & Floerkemeier, C. (2010). From the Internet of Computers to the Internet of Things. In K. Sachs, I. Petrov, & P. Guerrero (Hrsg.), From Active Data Management to Event-Based Systems and More (Bd. 6462, S. 242–259). Springer Berlin Heidelberg. https://doi.org/10.1007/978-3-642-17226-7_15
-
-
 ## Embedding in the Helpy MVP
 
 **Reactive Environment**
