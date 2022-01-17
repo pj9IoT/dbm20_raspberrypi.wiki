@@ -2,7 +2,7 @@
 
 # Setting the available state in teams via shortcuts/commands 
 
-Another perspective for our MVP "Helpy" could be the implementation of setting the available status directly in MS Teams dependent on actions and events triggered by the real environment of the thing (e.g. automated setting of the available status to "do not disturb" while the Raspberry PI is rotated 180 degrees or automated setting of the available status to "away" for 15/20 minutes after a period of 60 minutes for a break (perhaps with an alarm, which is ended by a choice between "I need a break" setting the status to "away" or "I don't need a break" resetting the 60 minute countdown.
+Another perspective for our MVP "Helpy" could be the implementation of setting the available status directly in MS Teams dependent on actions and events triggered by the real environment of the thing (e.g. automated setting of the available status to "do not disturb" while the Raspberry PI is rotated 180 degrees or automated setting of the available status to "away" for 15/20 minutes after a period of 60 minutes for a break (perhaps with an alarm, which is ended by a choice between "I need a break" setting the status to "away" or "I don't need a break" resetting the 60 minutes countdown).
 
 This idea could be realized via an MS Teams API or by automated controlling of the MS Teams GUI via shortcuts and commands. 
 
