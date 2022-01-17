@@ -10,7 +10,7 @@ As computers are getting cheaper, more performant and smaller in very short inte
 
 The objects in the IoT become smart objects by embedding computers or sensors capturing the environment of the object and interactions with the object, while the objects are still fully recognizable and usable in their original purpose. The embedded computers enable the use of internet services, connecting the thing with the internet, other things and people. Therefore, the embedding takes not only place in the object itself but also highly effects routines in the use of the object.
 
-## Embedding in the Helpy MVP
+## Embedding in the _Helpy_ MVP
 
 
 
