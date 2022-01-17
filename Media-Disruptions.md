@@ -5,6 +5,7 @@ A media disruption occurs when data is entered manually during information proce
 
 The use of digital business models is becoming more and more relevant for traditional physical industries. In the Internet of Things, these two characteristics combined to create a hybrid construct. In the value creation levels shown above, it can be seen that a large number of IoT elements can be involved in such a hybrid product.
 
+![Fleisch Formular](https://user-images.githubusercontent.com/97826367/149761133-bb989224-1d46-40ad-8c5f-992df813c645.PNG)
 
 
 In order to this knowledge, we created _Helpy_ - the smart office solution. According to the Fleisch Formula, we created a product-service-logic for our IoT product - _Helpy_.
