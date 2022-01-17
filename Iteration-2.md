@@ -10,7 +10,7 @@ After this decision the coding team started to develop the functions. These code
 
 
 ### v1.3 - joystick_functions.py (https://github.com/pj9IoT/dbm20_raspberrypi/blob/main/v1.3%20-%20joystick_functions.py)
-as described above the team started with the joystick functions to change the status of availability.
+as described above the team started with the joystick functions to change the color of the LED display related to the status of availability.
 
 ### v1.4 - Reminder_functions.py (https://github.com/pj9IoT/dbm20_raspberrypi/blob/main/v1.4%20-%20Reminder_functions)
 in this version the first (easy) version of the reminder functions for drinking water and airing the room for better humidity and air quality.
