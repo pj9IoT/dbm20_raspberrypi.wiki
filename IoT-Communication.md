@@ -19,15 +19,8 @@ the operating mode is about the communication infrastructure which contains the 
 
 **Physical properties:**
 
-The raspberry pi is connected via Wifi to the local network (base as access point) 
+The raspberry pi is connected via Wifi to the local network (base as access point). For Wifi there is usually a standard of IEEE-802.11(b) with a frequency band of 2.4 GHz. In case of low band width there can be some interference due to other sources with interference at same band width (2,4 GHz), making the local network the single point of failure absolutely crucial for this smart home solution Helpy.
 
-802.11b: 2.4GHz-2.485GHz-Spektrum​
-
-Low band width - can be some interferance due to other sources with iterference at same band width (2,4 GHz)​
-
-IEEE 802.15.4 • Bandbreite klein, effizient in Netzwerk- und Energieorganisation • Für Sensoren und Heimautomatisierung​
-
-Phys. Eigenschaften  Bandbreiten, Übertragungsraten, Frequenzen​
 
 
 
