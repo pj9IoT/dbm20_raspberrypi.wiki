@@ -10,7 +10,7 @@ The office and the work life are being supported and monitored by the integratio
 * drinking regularly by a time based reminder
 * Updating availibilty status ​by Joystick actions 
 
-**The _Helpy_ techonolgy:**
+### The _Helpy_ techonolgy:
 ​* Sensors: air humidity, Joystick
 * Effector / Actor: LED display
 * Anticipators: time based function - countdown
