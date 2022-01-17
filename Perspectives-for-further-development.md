@@ -1,6 +1,8 @@
 >In this chapter...
 
-# MQTT (Jonas)
+# MQTT 
+
+![IoTHHZ - Netzwerk Overview](https://user-images.githubusercontent.com/97231459/149768072-6e44678d-178c-4b61-91d7-75cab299e174.jpg)
 
 # Setting the available status in teams via shortcuts/commands 
 
