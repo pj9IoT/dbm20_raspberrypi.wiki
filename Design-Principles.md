@@ -37,6 +37,6 @@ The fitting of our solution was checked with regards to these design principles 
 ### **Feedback:**
 
 Every action is followed by a visible feedback. 
-* Ventilation reminder: visible countdown in numbers from descending 5 to 0 displayed, smiley :) displayed when countdown is over
+* Ventilation reminder: visible countdown in numbers from descending 5 to 0 displayed, :smile: displayed when countdown is over
 * Availability status: red light = absent, green light = available, yellow light = break
-* Drinking reminder: smiley :) displayed when drinking completed 
+* Drinking reminder: smiley :smile: displayed when drinking completed 
