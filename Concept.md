@@ -1,26 +1,22 @@
-## Ziel und MVP
-Das Ziel des Projekts war es, den Büroalltag für den Einzelnen durch den Raspberry Pi, der mit einem Sense Hat ausgestattet wurde, angenehmer zu machen und zu erleichtern. Im Kontext des Reactive Office wurden deshalb Anforderungen aus dem Büroalltag definiert, welche durch die Fähigkeiten und Möglichkeiten des Raspberry Pis mit Sense Hat (im Folgenden Raspberry Pi) unterstützt werden können. 
-Der Sense Hat verfügt über diverse Sensoren, zum Beispiel ein Thermometer, ein Geschwindigkeitssensor, ein Magnetometer und ein Luftfeuchtigkeitssensor. Zusätzlich hat er ein LED-Display, über das der Raspberry Pi kommunizieren kann. 
-Das MVP ist ein handlicher Helfer, welcher wesentliche Faktoren, wie den Wasserhaushalt des Anwenders und die Luftqualität überwacht und den Anwender regelmäßig an Trink- und Lüftpausen erinnert. Des Weiteren kann die Verfügbarkeit des Anwenders einfach und deutlich kommuniziert werden. 
-Erweiterte Funktionen wie die Koppelung des Anwesenheitsstatus an Anwendungen wie Microsoft Teams oder Microsoft Outlook wurden im MVP nicht umgesetzt. Grund hierfür waren Funktionalitäten wie die Überwachung der Luftqualität und des Wasserhaushalts, welche höher priorisiert wurden. 
+## Goal and MVP
+The goal of the project was to make everyday office life more pleasant and easier for the individual through the Raspberry Pi equipped with a Sense Hat. In the context of the Reactive Office, requirements from everyday office life were therefore defined, which can be supported by the capabilities and possibilities of the Raspberry Pi with Sense Hat (hereafter Raspberry Pi). 
+The Sense Hat has various sensors, for example a thermometer, a speed sensor, a magnetometer and a humidity sensor. In addition, it has an LED display through which the Raspberry Pi can communicate. 
+The MVP is a handy helper named _Helpy_ that monitors essential factors such as the user's water balance and air quality, and regularly reminds the user to take breaks for drinking and ventilation. Furthermore, the user's availability can be communicated easily and clearly. 
+Advanced features such as coupling the presence status to applications like Microsoft Teams or Microsoft Outlook were not implemented in the MVP. The reason for this was functionalities such as monitoring air quality and water balance, which were given higher priority. 
 
-## Funktionsbeschreibung 
-Die Bedienung des Raspberry Pis wird in erster Linie über den eingebauten Joystick durchgeführt. Hier stehen, wie bei den Pfeiltasten auf einer Computer-Tastatur die Möglichkeiten "oben", "unten", "links" und "rechts" zur Verfügung. 
-Sobald Der Raspberry Pi mit Strom versorgt ist, startet das Skript und ein Pixel leuchtet dauerhaft grün. Durch eine Aktion mit dem Joystick kann jetzt der Verfügbarkeitsstatus mitgeteilt und angezeigt werden. Nur wenn die Person verfügbar ist, werden weitere Aktionen vom Raspberry Pi durchgeführt. Folgende Einstellungen sind möglich: 
-* Joystick nach oben: Die Person ist verfügbar. Auf dem Display erscheint eine Laufschrift "Hello", anschließend leuchtet das Display grün. Aktionen wie die Überwachung des Wasserhaushalts und der Luftqualität werden gestartet. 
-* Joystick nach rechts: Die Person ist nicht verfügbar (Pause). Auf dem Display erscheint die Laufschrift "Break", anschließend leuchtet das Display gelb. Aktionen wie die Überwachung des Wasserhaushalts und der Luftqualität werden nicht durchgeführt. 
-* Joystick nach unten: Die Person ist nicht verfügbar (Abwesenheit). Auf dem Display erscheint die Laufschrift "Good Bye", anschließend leuchet das Display rot. Aktionen wie die Überwachung des Wasserhaushalts und der Luftqualität werden nicht durchgeführt.
+## Function Description
+The Raspberry Pi is primarily operated via the built-in joystick. Here, as with the arrow keys on a computer keyboard, the options "up", "down", "left" and "right" are available. 
+As soon as the Raspberry Pi is supplied with power, the script starts and one pixel lights up permanently green. By an action with the joystick, the availability status can now be communicated and displayed. Only while the person is available, further actions will be performed by the Raspberry Pi. The following status settings are possible: 
+* Joystick up: The person is available. A ticker "Hello" appears on the display, then the display lights up green. Actions such as monitoring the water balance and air quality are started. 
+* Joystick to the right: The person is not available (pause). The ticker "Break" appears on the display, then the display lights up yellow. Actions such as water balance and air quality monitoring are not performed. 
+* Joystick down: The person is not available (absence). The ticker "Good Bye" appears on the display, then the display lights up red. Actions such as water balance and air quality monitoring are not performed.
 
-Der Zustand kann jederzeit gewechselt werden, indem der Joystick in eine andere Richtung betätigt wird.
+The state can be changed at any time by operating the joystick in a different direction.
  
-Für die Erinnerung an Lüften und Trinken gibt es jeweils feste Zeitintervalle. Nach Ablauf des Lüfterinnerungs-Intervalls blinkt das Display rot und weiß, zeigt eine Laufschrift "AIR!" an und zeigt anschließend einen traurigen Smiley. Möchte man der Lüfterinnerung folgen, kann mit Betätigen des Joystick nach rechts der Lüft-Countdown (5 Minuten) gestartet werden. Nach dem Lüft-Countdown wird das Display blau, zeigt die Laufschrift "Airing completed" und einen lachenden Smiley. Das Lüfterinnerungsintervall wird zurückgesetzt. 
-Möchte man der Lüfterinnerung nicht folgen, betätigt man den Joystick nach links. Damit wird die Lüfterinnerung ignoriert und eine Laufschrift "Ignore" angezeigt. Das Lüfterinnerungsintervall wird erneut zurückgesetzt. 
+There are fixed time intervals for each of the ventilation and drinking reminders. After the fan reminder interval has expired, the display flashes red and white, shows a ticker "AIR!" and then displays a sad smiley. If you want to follow the fan reminder, you can start the fan countdown (5 minutes) by pressing the joystick to the right. After the airing countdown, the display turns blue, shows the ticker "Airing completed" and a laughing smiley. The fan reminder interval is reset. 
+If you do not want to follow the fan reminder, press the joystick to the left. This will ignore the fan reminder and display a ticker "Ignore". The fan reminder interval is reset again. 
 
-Die Trink-Erinnerung verläuft ähnlich. Nach Ablauf des Trink-Intervalls blinkt das Display rot und weiß, gefolgt von einer Laufschrift "DRINK!" und einem traurigen Smiley. Mit Betätigen des Joysticks nach links kann der Alarm ignoriert werden, es erscheint die Laufschrift "Ignore". Wird der Joystick nach rechts betätigt, erscheint die Laufschrift "Drink". und ein lachender Smiley wird angezeigt. 
-In beiden Fällen wird das Trinkerinnerungs-Intervall zurückgesetzt. 
+The drinking reminder proceeds similarly. After the drinking interval has elapsed, the display flashes red and white, followed by a ticker "DRINK!" and a sad smiley. By pressing the joystick to the left, the alarm can be ignored, the ticker "Ignore" appears. If the joystick is pressed to the right, the ticker "Drink!" appears and a laughing smiley is displayed. 
+In both cases, the drink reminder interval is reset. 
 
-Bei der Kontrolle der Luftqualität wird zusätzlich die Luftfeuchtigkeit gemessen. Wenn eine Luftfeuchtigkeit von 60% überschritten wird, wird der Anwender ebenfalls zum Lüften aufgefordert. Der Alarm und die Bedienung verläuft dabei identisch zur regelmäßigen Lüfterinnerung.
-
-
-
-
+When checking the air quality, the air humidity is also measured. If a humidity of 60% is exceeded, the user is also prompted to ventilate. The alarm and operation is identical to the regular fan reminder.
