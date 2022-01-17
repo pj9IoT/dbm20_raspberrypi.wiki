@@ -10,7 +10,6 @@
 * [IoT Communication](https://github.com/pjanouch/dbm20_raspberrypi/wiki/IoT-Communication)
 * [IoT Integration](https://github.com/pjanouch/dbm20_raspberrypi/wiki/IoT-Integration)
 * [Reactive Room](https://github.com/pjanouch/dbm20_raspberrypi/wiki/Reactive-Room)
-* [State diagrams](https://github.com/pjanouch/dbm20_raspberrypi/wiki/State-Diagram)
 * [Design Principles](https://github.com/pjanouch/dbm20_raspberrypi/wiki/Design-Principles)
 * [Media Disruptions](https://github.com/pjanouch/dbm20_raspberrypi/wiki/Media-Disruptions)
 
