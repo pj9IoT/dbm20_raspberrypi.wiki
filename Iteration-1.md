@@ -15,6 +15,6 @@ The development team furthermore decided to divide the development process into 
 * Verbindung herstellen (LAN Kabel, später WiFi)
 
 
-Wolle:
-
-* erste Versuche (drehen / IoT like a HHZ) --> https://trinket.io/sense-hat
+## first try
+After everything was set up, the development team was able to start with the first code versions.
+Since the development is a team of 3 people with to raspberryhttps://trinket.io/sense-hat
