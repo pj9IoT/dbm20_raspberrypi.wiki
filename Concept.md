@@ -21,9 +21,6 @@ In beiden Fällen wird das Trinkerinnerungs-Intervall zurückgesetzt.
 
 Bei der Kontrolle der Luftqualität wird zusätzlich die Luftfeuchtigkeit gemessen. Wenn eine Luftfeuchtigkeit von 60% überschritten wird, wird der Anwender ebenfalls zum Lüften aufgefordert. Der Alarm und die Bedienung verläuft dabei identisch zur regelmäßigen Lüfterinnerung.
 
-## Eingesetzte Technologien und Services und deren Zusammenspiel
-
-
 
 
 
