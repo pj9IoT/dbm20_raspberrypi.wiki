@@ -15,7 +15,7 @@ The development team furthermore decided to divide the development process into 
 * Verbindung herstellen (LAN Kabel, später WiFi)
 
 
-## first code versions
+# code versions
 After everything was set up, the development team was able to start with the first code versions.
 Since the development is a team of 3 people with two hardware devices we also used the free sense hat emulator: https://trinket.io/sense-hat
 
