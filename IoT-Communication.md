@@ -15,12 +15,19 @@ Our SSH connection via IP is realized between the SSH server (Computer as local 
 
 **Operating mode:**
 
-
-
-The operationg mode of this smart office solution is infrastructure-orientated, where the Raspberry Pi's are connected to a local network, representing the access point for communication, subsribing and publishing, with the MQTT broker via MQTT protocol. In case the Raspberry Pi's as smart objects could communicate directly with each other, access points like connection to local networks via Wifi would not be required. Mobile devises can change local networks for communiction with the MQTT Broker at any time. 
+the operating mode is about the communication infrastructure which contains the principles and technologies that enable smart objects to communicate and exchange data. The operating mode Helpy smart office solution is infrastructure-orientated. The raspberry pi and the computer are connected via Wifi to a local network. This represents the access point for communication and data exchange between wireless devices. It is the local network as the base, connecting all devices (computer and raspberry pi with sensehat). 
 
 **Physical properties:**
 
+The raspberry pi is connected via Wifi to the local network (base as access point) 
+
+802.11b: 2.4GHz-2.485GHz-Spektrum​
+
+Low band width - can be some interferance due to other sources with iterference at same band width (2,4 GHz)​
+
+IEEE 802.15.4 • Bandbreite klein, effizient in Netzwerk- und Energieorganisation • Für Sensoren und Heimautomatisierung​
+
+Phys. Eigenschaften  Bandbreiten, Übertragungsraten, Frequenzen​
 
 
 
