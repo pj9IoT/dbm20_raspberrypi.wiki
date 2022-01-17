@@ -10,7 +10,7 @@ In the following we call it the "Fleisch Formula", according to Elgar Fleisch.
 
 ![FleischFormel](https://user-images.githubusercontent.com/96056780/149774766-04f2b85c-e62b-44d5-bbd9-fa865fe75e2d.png)
 
-_Digital Business Management, Module IoT, The Internet of Things‐Products‐Services Logic, Page 8_
+Source graphic: _Digital Business Management, Module IoT, The Internet of Things‐Products‐Services Logic, Page 8_
 
 ## Implementation @_Helpy_
 
