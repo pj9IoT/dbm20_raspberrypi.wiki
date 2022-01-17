@@ -8,7 +8,7 @@ In IoT, the combination of thing-based functions and IT-based services are combi
 
 In the following we call it the "Fleisch Formula", according to Elgar Fleisch. 
 
-![FleischFormel](https://user-images.githubusercontent.com/96056780/149779730-b1096111-e764-4b41-b2d0-dbdf23099dd2.png)
+![FleischFormel](https://user-images.githubusercontent.com/96056780/149791641-8fb84566-e3f3-43b1-927c-479b58e476fc.png)
 
 Source graphic: _Digital Business Management, Module IoT, The Internet of Things‐Products‐Services Logic, Page 8_
 
