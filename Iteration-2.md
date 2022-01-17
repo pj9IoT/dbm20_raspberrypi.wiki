@@ -1,10 +1,22 @@
 ## Choosing the functionalities for the MVP
 
-After the first iteration the coding team decided to set up a team meeting to discuss the needed functions of a MVP to be be implented on the basis of the VPC. The team decided to have the following three basic functions for the MVP (more detailed here https://github.com/pj9IoT/dbm20_raspberrypi/wiki/Concept):
+After the first iteration the coding team decided to set up a team meeting to discuss the needed functions of a MVP to be be implemented on the basis of the VPC. The team decided to have the following three basic functions for the MVP (more detailed here https://github.com/pj9IoT/dbm20_raspberrypi/wiki/Concept):
 
 1. using the joystick to change the availability status
 2. reminder functions for drinking and airing
 3. warning if the humidity in the room is over 68% or under 43%
 
-After this decision the coding team started to develop the functions. These code versions can be found under v1.3 & v1.4.
-The first merged version of all these functions were developed and tested under v1.5.
+After this decision the coding team started to develop the functions. These code versions can be found in the next versions as described below.
+
+
+### v1.3 - joystick_functions.py (https://github.com/pj9IoT/dbm20_raspberrypi/blob/main/v1.3%20-%20joystick_functions.py)
+as described above the team started with the joystick functions to change the status of availability.
+
+### v1.4 - Reminder_functions.py (https://github.com/pj9IoT/dbm20_raspberrypi/blob/main/v1.4%20-%20Reminder_functions)
+in this version the first (easy) version of the reminder functions for drinking water and airing the room for better humidity and air quality.
+
+### v1.5 - functions_merged.py (https://github.com/pj9IoT/dbm20_raspberrypi/blob/main/v1.5%20-%20functions_merged.py)
+In v1.5 the first merge of all the needed functions was done. V1.5 was the hardest version to develop for the team. Especially to make sure all the functionalities needed from earlier versions are working in one single script. For finalizing the v1.5 we proceeded in iteration 3.
+
+
+
