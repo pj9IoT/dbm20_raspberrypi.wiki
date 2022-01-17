@@ -2,7 +2,7 @@
 
 # Setting the available state in teams via shortcuts/commands 
 
-Another perspective for our MVP "Helpy" could be the implementation of setting available states directly in MS Teams dependent on actions and events triggered by the real environment of the thing (e.g. automated setting of the available state to "do not disturb" while the Raspberry PI is rotated 180 degrees or automated setting of the available state to "away" for 15/20 minutes after a period of 60 minutes for a break (perhaps with an alarm, which is ended by a choice between "I need a break" setting the state to "away" or "I don't need a break" resetting the 60 minute countdown.
+Another perspective for our MVP "Helpy" could be the implementation of setting the available status directly in MS Teams dependent on actions and events triggered by the real environment of the thing (e.g. automated setting of the available status to "do not disturb" while the Raspberry PI is rotated 180 degrees or automated setting of the available status to "away" for 15/20 minutes after a period of 60 minutes for a break (perhaps with an alarm, which is ended by a choice between "I need a break" setting the status to "away" or "I don't need a break" resetting the 60 minute countdown.
 
 This idea could be realized via an MS Teams API or by automated controlling of the MS Teams GUI via shortcuts and commands. 
 
@@ -10,7 +10,7 @@ The second approach could be implemented as follows (each step represents an act
 
 1.) Press STRG+E (Windows) or Command+E (Mac), to open the search bar in Teams. 
 
-2.) Trigger one of the following commands, depending on action/event in the real environment/on the Raspberry PI:
+2.) Execute one of the following commands, triggered by an action/event in the real environment/on the Raspberry PI:
 
 _/available_ - Set your status to available.
 
@@ -28,13 +28,13 @@ _/dnd_ - Set your status to do not disturb.
 
 https://support.microsoft.com/de-de/office/tastenkombinationen-für-microsoft-teams-2e8e2a70-e8d8-4a19-949b-4c36dd5292d2
 
-Since there is no shortcut for the available state in Teams, the state has to be set via commands.
+Since there is no shortcut for the available status in Teams, the status has to be set via commands.
 
 ## Commands for MS Teams
 
 https://support.microsoft.com/en-us/office/use-commands-in-teams-88f61508-284d-417f-a53d-9e082164050b
 
-### Command to set the state:
+### Commands to set the status:
 
 _/available_ - Set your status to available.
 
