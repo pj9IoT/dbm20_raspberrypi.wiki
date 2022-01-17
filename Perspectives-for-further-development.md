@@ -2,15 +2,15 @@
 
 # Setting the available state in teams via shortcuts/commands 
 
-Another perspective for our MVP "Helpy" could be the implementation of setting the available status directly in MS Teams dependent on actions and events triggered by the real environment of the thing (e.g. automated setting of the available status to "do not disturb" while the Raspberry PI is rotated 180 degrees or automated setting of the available status to "away" for 15/20 minutes after a period of 60 minutes for a break (perhaps with an alarm, which is ended by a choice between "I need a break" setting the status to "away" or "I don't need a break" resetting the 60 minutes countdown).
+Another perspective for our MVP "Helpy" could be the implementation of setting the available status directly in MS Teams dependent on actions and events triggered by the real environment of the thing (e.g. automated setting of the available status to "do not disturb" while the Raspberry PI is rotated 180 degrees/joystick operation or automated setting of the available status to "away" for a specific time after a period of 60 minutes for a break (perhaps with an alarm, which is ended by a choice between "I need a break" setting the status to "away" or "I don't need a break" resetting the 60 minutes countdown).
 
 This idea could be realized via an MS Teams API or by automated controlling of the MS Teams GUI via shortcuts and commands. 
 
 The second approach could be implemented as follows (each step represents an action run by the code to control the MS Teams GUI):
 
-1.) Press STRG+E (Windows) or Command+E (Mac), to open the search bar in Teams. 
+1.) If action is triggered (e.g. rotate the PI 180 degrees), press STRG+E (Windows) or Command+E (Mac), to open the search bar in Teams. 
 
-2.) Execute one of the following commands, triggered by an action/event in the real environment/on the Raspberry PI:
+2.) Execute one of the following commands, triggered by the action/event in the real environment/on the Raspberry PI:
 
 _/available_ - Set your status to available.
 
