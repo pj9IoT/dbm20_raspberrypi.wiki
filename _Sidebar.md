@@ -9,8 +9,8 @@
 * [Embedding](https://github.com/pjanouch/dbm20_raspberrypi/wiki/Embedding)
 * [IoT Communication](https://github.com/pjanouch/dbm20_raspberrypi/wiki/IoT-Communication)
 * [IoT Integration](https://github.com/pjanouch/dbm20_raspberrypi/wiki/IoT-Integration)
-* [Reactive Room](https://github.com/pjanouch/dbm20_raspberrypi/wiki/Reactive-Room)
 * [Design Principles](https://github.com/pjanouch/dbm20_raspberrypi/wiki/Design-Principles)
+* [Reactive Room](https://github.com/pjanouch/dbm20_raspberrypi/wiki/Reactive-Room)
 * [Media Disruptions](https://github.com/pjanouch/dbm20_raspberrypi/wiki/Media-Disruptions)
 
 # Concept & Idea
