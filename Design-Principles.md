@@ -21,20 +21,22 @@ We observed the following **three design principles** during the development of 
 
 The fitting of our solution was checked with regards to these design principles in the evaluation phase.
 
-## **Our implemenation _Helpy_:**
+## **Our implemenation _Helpy_**
 
 **Invisibility:**
-* Sensors measuring air quality in the background 
-* Countdown for ventilation and drinking reminder running in the background  
+
+* Sensors are measuring the air quality in the background 
+* Countdown for ventilation and drinking reminder is running in the background  
 
 **Manual override:**
-* In case of ventilation reminder user can choose to accept (Joystick right - Countdown starts) or ignore (Joystick left - ignore)
-* In case of drinking reminder user can choose to accept (Joystick right - start drinking) or ignore (Joystick left - ignore)
-* Availability status can be changed manually by the user
+
+* Ventilation reminder: the user can choose to accept (Joystick right - Countdown starts) or ignore (Joystick left - ignore) the reminder 
+* Drinking reminder: the user can choose to accept (Joystick right - start drinking) or ignore (Joystick left - ignore) the reminder
+* Availability status: the status can be changed manually by the user
 
 **Feedback:**
 
-Every action is followed by a visible feedback 
-* Ventilation reminder: visible countdown in numbers from 5 to 0, smiley when countdown is over
-* Availability status: red light - absent, green light - available, yellow light - break
-* Drinking reminder: smiley when drinking finished 
+Every action is followed by a visible feedback. 
+* Ventilation reminder: visible countdown in numbers from descending 5 to 0 displayed, smiley  displayed when countdown is over
+* Availability status: red light = absent, green light = available, yellow light = break
+* Drinking reminder: smiley displayed when drinking finished 
