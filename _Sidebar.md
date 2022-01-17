@@ -19,7 +19,7 @@
 * [Requirements](https://github.com/pjanouch/dbm20_raspberrypi/wiki/Requirements)
 * [Value Proposition Canvas](https://github.com/pjanouch/dbm20_raspberrypi/wiki/VPC)
 * [Elevator Pitch](https://github.com/pj9IoT/dbm20_raspberrypi/wiki/Elevator-Pitch)
-* [Makros/Hot Keys/Commands for MS Teams (set state)](https://github.com/pj9IoT/dbm20_raspberrypi/wiki/Makros-Hot-Keys-Commands---Microsoft-Teams)
+* [Perspectives](https://github.com/pj9IoT/dbm20_raspberrypi/wiki/Perspectives-for-further-development)
 
 # Process (Prototype & Implementation)
 
