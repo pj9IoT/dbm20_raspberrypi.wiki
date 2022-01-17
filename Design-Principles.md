@@ -31,6 +31,7 @@ The fitting of our solution was checked with regards to these design principles 
 * Availability status can be changed manually by the user
 
 **Feedback**
+
 Every action is followed by a visible feedback 
 * Ventilation reminder: visible countdown in numbers from 5 to 0, smiley when countdown is over
 * Availability status: red light - absent, green light - available, yellow light - break
