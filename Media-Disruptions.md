@@ -13,7 +13,7 @@ In order to this knowledge, we created _Helpy_ - the smart office solution. Acco
 
 ### _Helpy_ - the smart office solution - Fleisch Formula
 
-[Helpy Fleisch Formular](https://user-images.githubusercontent.com/97826367/149771580-c5bd4344-a8b3-4fd6-a7ce-04e21337ad4e.PNG)
+![Helpy Fleisch Formular](https://user-images.githubusercontent.com/97826367/149771580-c5bd4344-a8b3-4fd6-a7ce-04e21337ad4e.PNG)
 
 **References**
 > Fleisch, E. (2010, January). What is the Internet of Things? An Economic Perspective. Auto-ID Labs White Paper
