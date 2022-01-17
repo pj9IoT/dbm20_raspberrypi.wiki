@@ -11,6 +11,7 @@ The office and the work life are being supported and monitored by the integratio
 * Updating availibilty status ​by Joystick actions 
 
 **The _Helpy_ techonolgy:**
+
 ​* Sensors: air humidity, Joystick
-* Effectors: LED display
+* Effector / Actor: LED display
 * Anticipators: time based function - countdown
