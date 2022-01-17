@@ -1,1 +1,0 @@
-![IoTHHZ - Netzwerk Overview](https://user-images.githubusercontent.com/97231459/149735845-7477affc-2eca-4305-a7e7-f98f75bdce62.jpg)
