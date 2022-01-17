@@ -4,10 +4,10 @@
 
 ## Responsibilities:
 * Philip Janouch: GitHub, Experimentation & Exploration, Exploration Test Setup, MVP
-* Catherine Tuschak: Video Edit, Elevator Pitch, Personas
+* Catherine Tuschak: Video Edit, Elevator Pitch, Personas, Presentation Slides
 * Jonas Schweizer: Video Design, Communication Behavior
 * Gereon Nürnberger: GitHub, Embedding 
-* Julia Luz: Value Proproposition Canvas, Economic Principles (Fleisch Formula) 
+* Julia Luz: Value Proproposition Canvas, Reactive Room, Media Disruptions 
 * Wolfram Schädler: Experimentation & Exploration, Exploration Test Setup, MVP
-* Luise Knaupp: Experimentation & Exploration, Exploration Test Setup, MVP
-* Valentina Rohne: Value Proproposition Canvas, Presentation Slides, Economic Principles (Fleisch Formula)
+* Luise Knaupp: Experimentation & Exploration, Exploration Test Setup, Reactive Room, Media Disruptions
+* Valentina Rohne: Value Proproposition Canvas, Presentation Slides, Reactive Room, Media Disruptions
