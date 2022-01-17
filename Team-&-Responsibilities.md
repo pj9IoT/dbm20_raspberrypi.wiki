@@ -1,4 +1,4 @@
-![Team Members](https://my.hidrive.com/#$/users/archive-7015/IoT%20Helpy)
+![Team Members](https://my.hidrive.com/lnk/vOBJuEJZ)
 
 **Responsibilities:**
 * Philip Janouch: GitHub, Experimentation & Exploration, Exploration Test Setup, MVP
