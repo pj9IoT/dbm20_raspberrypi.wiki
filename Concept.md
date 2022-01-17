@@ -19,7 +19,7 @@ Möchte man der Lüfterinnerung nicht folgen, betätigt man den Joystick nach li
 Die Trink-Erinnerung verläuft ähnlich. Nach Ablauf des Trink-Intervalls blinkt das Display rot und weiß, gefolgt von einer Laufschrift "DRINK!" und einem traurigen Smiley. Mit Betätigen des Joysticks nach links kann der Alarm ignoriert werden, es erscheint die Laufschrift "Ignore". Wird der Joystick nach rechts betätigt, erscheint die Laufschrift "Drink". und ein lachender Smiley wird angezeigt. 
 In beiden Fällen wird das Trinkerinnerungs-Intervall zurückgesetzt. 
 
-Bei der Kontrolle der Lufqualität wird zusätzlich die Luftfeuchtigkeit gemessen. Wenn eine Luftfeuchtigkeit von 60% überschritten wird, wird der Anwender ebenfalls zum Lüften aufgefordert. Der Alarm und die Bedienung verläuft dabei identisch zur regelmäßigen Lüfterinnerung.
+Bei der Kontrolle der Luftqualität wird zusätzlich die Luftfeuchtigkeit gemessen. Wenn eine Luftfeuchtigkeit von 60% überschritten wird, wird der Anwender ebenfalls zum Lüften aufgefordert. Der Alarm und die Bedienung verläuft dabei identisch zur regelmäßigen Lüfterinnerung.
 
 ## Eingesetzte Technologien und Services und deren Zusammenspiel
 
