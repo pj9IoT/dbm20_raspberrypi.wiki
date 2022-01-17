@@ -12,7 +12,7 @@
 * [Reactive Room](https://github.com/pjanouch/dbm20_raspberrypi/wiki/Reactive-Room)
 * [State diagrams](https://github.com/pjanouch/dbm20_raspberrypi/wiki/State-Diagram)
 * [Design Principles](https://github.com/pjanouch/dbm20_raspberrypi/wiki/Design-Principles)
-* [Media Breaks](https://github.com/pjanouch/dbm20_raspberrypi/wiki/Media-Breakts)
+* [Media Disruptions](https://github.com/pjanouch/dbm20_raspberrypi/wiki/Media-Breakts)
 
 # Concept & Idea
 
