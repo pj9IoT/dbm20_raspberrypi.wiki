@@ -6,7 +6,7 @@ A media disruption occurs when data needs to be transferred between systems manu
 
 In IoT, the combination of Thing-based functions and IT-based services are combined to create a hybrid construct. In the value creation levels, it can be seen that a large number of IoT elements can be involved in such a hybrid product. IoT bridges the gap between the physical and the digital world.In the following we call it "The Fleisch Formula", according to Elgar Fleisch. 
 
-![Fleisch Formular](https://user-images.githubusercontent.com/97826367/149761133-bb989224-1d46-40ad-8c5f-992df813c645.PNG)
+![FleischFormel](https://user-images.githubusercontent.com/96056780/149774766-04f2b85c-e62b-44d5-bbd9-fa865fe75e2d.png)
 
 _The Internet of Things‐Products‐Services Logic, Page 8_
 
