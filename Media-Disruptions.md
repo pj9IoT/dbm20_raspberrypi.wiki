@@ -12,11 +12,16 @@ In the following we call it the "Fleisch Formula", according to Elgar Fleisch.
 
 _The Internet of Things‐Products‐Services Logic, Page 8_
 
-In order to this knowledge, we created _Helpy_ - the smart office solution. According to the Fleisch Formula, we created a product-service-logic for our IoT product - _Helpy_.
-
 ## Implementation @_Helpy_
 
+In order to this knowledge, we created _Helpy_ - the smart office solution. According to the Fleisch Formula, we created following product-service-logic for our IoT product - _Helpy_.
+
 ![Helpy Fleisch Formular](https://user-images.githubusercontent.com/97826367/149771580-c5bd4344-a8b3-4fd6-a7ce-04e21337ad4e.PNG)
+
+### Main media disruptions fixed by _Helpy_:
+* Availability status is immediately visible via LED signs according to predefined color logic 
+* Room "reacts" automatically via LED sign and requests ventilation if air quality is poor
+* Automated timer with reminder function for drinking
 
 **References**
 > Fleisch, E. (2010, January). What is the Internet of Things? An Economic Perspective. Auto-ID Labs White Paper
