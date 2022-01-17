@@ -8,7 +8,7 @@ In IoT, the combination of thing-based functions and IT-based services are combi
 
 In the following we call it the "Fleisch Formula", according to Elgar Fleisch. 
 
-![FleischFormel](https://user-images.githubusercontent.com/96056780/149774766-04f2b85c-e62b-44d5-bbd9-fa865fe75e2d.png)
+![FleischFormel](https://user-images.githubusercontent.com/96056780/149779730-b1096111-e764-4b41-b2d0-dbdf23099dd2.png)
 
 Source graphic: _Digital Business Management, Module IoT, The Internet of Things‐Products‐Services Logic, Page 8_
 
@@ -16,7 +16,7 @@ Source graphic: _Digital Business Management, Module IoT, The Internet of Things
 
 In order to this knowledge, we created _Helpy_ - the smart office solution. According to the Fleisch Formula, we created following product-service-logic for our IoT product - _Helpy_.
 
-![Helpy Fleisch Formular](https://user-images.githubusercontent.com/97826367/149771580-c5bd4344-a8b3-4fd6-a7ce-04e21337ad4e.PNG)
+![FleischFormel_Helpy](https://user-images.githubusercontent.com/96056780/149779838-dcb54013-e8f4-4b38-beeb-ef5acf17d044.png)
 
 ### Main media disruptions fixed by _Helpy_:
 * Availability status is immediately visible via LED signs according to predefined color logic 
