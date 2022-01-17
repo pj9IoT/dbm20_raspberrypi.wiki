@@ -4,7 +4,9 @@ From an abstract perspective the logic of IoT business models can be summarized 
 
 A media disruption occurs when data needs to be transferred between systems manually during. This can worsen the data quality due to errors and slow down the process due to amount of time for data transfer. This can be greatly reduced by digital systems.
 
-In IoT, the combination of thing-based functions and IT-based services are combined to create a hybrid construct. By this way IoT bridges the gap between the physical and the digital world. In the following we call it "The Fleisch Formula", according to Elgar Fleisch. 
+In IoT, the combination of thing-based functions and IT-based services are combined to create a hybrid construct. By this way IoT bridges the gap between the physical and the digital world. 
+
+In the following we call it the "Fleisch Formula", according to Elgar Fleisch. 
 
 ![FleischFormel](https://user-images.githubusercontent.com/96056780/149774766-04f2b85c-e62b-44d5-bbd9-fa865fe75e2d.png)
 
@@ -12,7 +14,7 @@ _The Internet of Things‐Products‐Services Logic, Page 8_
 
 In order to this knowledge, we created _Helpy_ - the smart office solution. According to the Fleisch Formula, we created a product-service-logic for our IoT product - _Helpy_.
 
-### _Helpy_ - the smart office solution - Fleisch Formula
+## Implementation @_Helpy_
 
 ![Helpy Fleisch Formular](https://user-images.githubusercontent.com/97826367/149771580-c5bd4344-a8b3-4fd6-a7ce-04e21337ad4e.PNG)
 
