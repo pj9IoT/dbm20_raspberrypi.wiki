@@ -12,7 +12,7 @@ In the following we call it the "Fleisch Formula", according to Elgar Fleisch.
 
 Source graphic: _Digital Business Management, Module IoT, The Internet of Things‐Products‐Services Logic, Page 8_
 
-## Implementation @_Helpy_
+## Our Implementation @_Helpy_
 
 In order to this knowledge, we created _Helpy_ - the smart office solution. According to the Fleisch Formula, we created following product-service-logic for our IoT product - _Helpy_.
 
