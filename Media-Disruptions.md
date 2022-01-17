@@ -1,4 +1,4 @@
-From an abstract perspective the logic of IoT business models can be summarized to a simple formula: The Internet of Things-Products-Services Logic. The value of an IoT solution is achieved by merging a physical product with a digital service.  In the following, we call it "The Fleisch Formula", according to Elgar Fleisch. 
+From an abstract perspective the logic of IoT business models can be summarized to a simple formula: The Internet of Things-Products-Services Logic. The value of an IoT solution is achieved by merging a physical product with a digital service.  In the following we call it "The Fleisch Formula", according to Elgar Fleisch. 
 
 ### Media Disruptions
 A media disruption occurs when data is entered manually during information processing and an error occurs. In addition, manual data entry requires a considerable amount of time, which can be greatly reduced by digital systems. Media disruptions slow down the processing of data and worsen the data quality.
