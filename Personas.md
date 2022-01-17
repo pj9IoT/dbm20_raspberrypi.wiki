@@ -2,5 +2,7 @@ Already at the beginning of a project it is important to have a concrete idea ab
 
 
 
-References
-https://www.romanpichler.com/tools/
+**References**
+> Selbstbewusstes lächelndes mädchen, junger profi, der optimistisch aussieht | Kostenlose Foto (freepik.com)
+
+> Nahaufnahme des lächelnden attraktiven jungen geschäftsmannes trägt weißes hemd im büro | Kostenlose Foto (freepik.com)
