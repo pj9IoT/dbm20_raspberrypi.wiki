@@ -1,4 +1,4 @@
-## **In Theory**
+# **In Theory**
 
 The fundamental idea of IoT is to embed smart objects (devices with sensors and communication technologies) in our environment.
 
@@ -21,7 +21,7 @@ We observed the following **three design principles** during the development of 
 
 The fitting of our solution was checked with regards to these design principles in the evaluation phase.
 
-## **Our implemenation @_Helpy_**
+# **Our implemenation @_Helpy_**
 
 **Invisibility:**
 
