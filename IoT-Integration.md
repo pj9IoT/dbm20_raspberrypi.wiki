@@ -8,7 +8,7 @@ There are two types of connections that smart devices things use to connect to t
 * **Indirect**, where communication to the IoT is mediated by some method other than IP.
 
 The raspberry pi has a Wlan module which makes it capable of connecting to the internet. It is a **direct communication** of the IoT device (raspberry pi with sensehat) which is connected directly via IP with the local network (gateway = WLAN router) and through that local host to the computer as well. 
-In case of further enhance the smart solution **_Helpy_** there would be a IoT platform in addition (MQTT Broker).
+In case of further enhance there would be a IoT platform in addition (MQTT Broker) for the smart solution **_Helpy_**.
 ![IoT Integration](https://user-images.githubusercontent.com/97231459/149945066-2ff553b4-2f92-4bf7-97ad-906ce25af1c6.jpg)
 
 Source graphic: _Own graphic - referring to Digital Business Management, Module IoT, 08 IoT Platforms_
