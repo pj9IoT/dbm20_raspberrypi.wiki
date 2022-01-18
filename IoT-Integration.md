@@ -1,6 +1,6 @@
 > In this chapter about IoT Integration the focus is on how distributed devices are integrated into the smart office solution Helpy. We focus on communication, data transfer and messaging
 
-## Communication:
+# Communication:
 
 The raspberry pi has a Wlan module which makes it capable of connecting to the internet. It is a **direct communication** of the IoT device (raspberry pi with sensehat) which is connected directly with the local network (gateway = WLAN router) and through that local host to the computer as well. 
 In case of further enhance the smart solution Helpy there would be a IoT platform in addition (MQTT Broker)
