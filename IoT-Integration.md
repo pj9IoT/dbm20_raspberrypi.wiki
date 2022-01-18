@@ -4,8 +4,8 @@
 
 There are two types of connections that smart devices things use to connect to the Internet: 
 
-* Direct, where the smart device can talk as a client in more-or-less real time to whatever remote online application or a server.
-* Indirect, where communication to the IoT is mediated by some method other than IP.
+* **Direct**, where the smart device can talk as a client in more-or-less real time to whatever remote online application or a server.
+* **Indirect**, where communication to the IoT is mediated by some method other than IP.
 
 The raspberry pi has a Wlan module which makes it capable of connecting to the internet. It is a **direct communication** of the IoT device (raspberry pi with sensehat) which is connected directly via IP with the local network (gateway = WLAN router) and through that local host to the computer as well. 
 In case of further enhance the smart solution Helpy there would be a IoT platform in addition (MQTT Broker).
@@ -15,10 +15,17 @@ In case of further enhance the smart solution Helpy there would be a IoT platfor
 Source graphic: Own graphic - referring to Digital Business Management, Module IoT, 08 IoT Platforms
 
 
-Indirekte Anbindung (IoT Gerät ist nicht internet-fähig)  Gateway mit IoT Gerätespezifischer Kommunikationsschnittstelle und IoT Plattform Schnittstelle​
+### Message exchange pattern:
+
+There are three types of message exchange pattern that smart devices can use for exchanging information:
+* Push/Pull
+* Publish/Subscribe
+* Request/Response
+
+
 Push: Sender initiiert den Nachrichtenaustausch  Stellt die Nachricht zur Verfügung, überlässt es einer anderen Instanz, die Nachricht an den/die Empfänger auszuliefern  Informiert zuerst bekannte / unbekannt Empfänger, dass Nachrichtenaustausch
 
-## Message exchange pattern:
+
 
 ### Data transfer:
 
