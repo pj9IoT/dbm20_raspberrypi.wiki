@@ -1,1 +1,1 @@
-Lorem ipsum
+For a little overview, look at our slides:
