@@ -29,4 +29,6 @@ Topic based  Nachrichten werden in benannte Themen unterteilt  Publisher s
 Datentransport = Sporadisch  Daten kommen in zufälligen Intervallen  Es werden jeweils wenige Daten / Nachrichten ausgetauscht​
 
 
-Hinweis: Eine IoT Anwendung kann an unterschiedlichen Stellen verschiedene Arten von Kommunikation, Austauschmuster, Datentransfer nutzen. Zeigen Sie wo in Ihrer Anwendung, welche Art von Kommunikation, Austauschmuster, Datentransfer stattfindet.
+> References:
+
+https://www.networkworld.com/article/2165483/indirectly-connected-to-the-internet-of-things.html
