@@ -23,12 +23,12 @@ Therefore, the Helpy MVP is currently not embedded into an object since the Rasp
 
 **Perspective: Embedding _Helpy_**
 
-Embedding _Helpy_ into a thing...
+Embedding _Helpy_ into a thing would...
 
 
 **Reactive Environment**
 
-Smart environments consist of a certain space which got enhanced by embedded systems like sensors and other smart objects connected via a network. Users in reactive environments have the possibility to act on which smart objects are going to react. The users action in the environment triggers the environment interpreting the action, which allows the user to take shortcuts (e.g. room temperature to low, automatically adjust the thermostat). This is affecting the routine in a positive way by saving time for the user and helping him to stay healthy without leaving the context.
+Reactive environments consist of a certain space which got enhanced by embedded systems like sensors and other smart objects connected via a network. Users in reactive environments have the possibility to act on which smart objects are going to react. The users action in the environment triggers the environment interpreting the action, which allows the user to take shortcuts (e.g. room temperature to low, automatically adjust the thermostat). This is affecting the routine in a positive way by saving time for the user and helping him to stay healthy without leaving the context.
 
 ***
 
