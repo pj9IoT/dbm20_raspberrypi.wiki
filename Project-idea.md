@@ -9,7 +9,7 @@
 * Measurement of air quality and reminder function for regular ventilation  
 
 Popularized by Eric Ries the therm **MVP** is a development technique of the Lean Startup concept. A _minimum viable product_ is a product which consists of only core features. It is typically deployed early on in the product development as soon as the core functionality is given so that early adopters can give feedback. In that way it is easy to find the right product vision from an early prototype. An MVP is an artifact in an iterative process of idea generation, prototyping, presentation, data collection, analysis and learning.
-## MVP:
+## MVP
 ### Availability status:   ​
 * Steering via Joystick​
 * Output of colour logics depending on status​
