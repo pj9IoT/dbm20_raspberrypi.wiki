@@ -4,8 +4,8 @@
 
 There are two types of connections that smart devices things use to connect to the Internet: 
 
-1. Direct, where the smart device can talk as a client in more-or-less real time to whatever remote online application or a serve
-2. Indirect, where communication to the IoT is mediated by some method other than IP.
+* 1. Direct, where the smart device can talk as a client in more-or-less real time to whatever remote online application or a server.
+* 1. Indirect, where communication to the IoT is mediated by some method other than IP.
 
 The raspberry pi has a Wlan module which makes it capable of connecting to the internet. It is a **direct communication** of the IoT device (raspberry pi with sensehat) which is connected directly via IP with the local network (gateway = WLAN router) and through that local host to the computer as well. 
 In case of further enhance the smart solution Helpy there would be a IoT platform in addition (MQTT Broker).
@@ -29,6 +29,6 @@ Topic based  Nachrichten werden in benannte Themen unterteilt  Publisher s
 Datentransport = Sporadisch  Daten kommen in zufälligen Intervallen  Es werden jeweils wenige Daten / Nachrichten ausgetauscht​
 
 
-> References:
+**References:**
 
-https://www.networkworld.com/article/2165483/indirectly-connected-to-the-internet-of-things.html
+> https://www.networkworld.com/article/2165483/indirectly-connected-to-the-internet-of-things.html
