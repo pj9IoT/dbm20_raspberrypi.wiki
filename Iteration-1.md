@@ -12,7 +12,8 @@ The development team furthermore decided to divide the development process into 
 ## Technologies and services used and their interaction
 
 First of all we started with the composition of the Raspberry Pi 4 and the installtion of the Sense Hat at the top of the Pi. It was really simple to mount it with four screws.
-After the hardware installation we've downloaded the Pi OS light at the following website: https://www.raspberrypi.com/software/ 
+After the hardware installation we've downloaded the Pi OS light at the following website: https://www.raspberrypi.com/software/
+ 
 Before we're able to install the OS we had to create a image with Balena Etcher. Afterwards we've installed the image at the delivered SD card.
 
 In the next step we connected the Pi with the internet router via LAN-cable. After discovering the IP-adress  of the Pi in the router, we've set up the SSH connection to get the first time access to the PI.
