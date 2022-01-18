@@ -1,4 +1,4 @@
-This is our smart office solution Helpy!
+This is our smart office solution _**Helpy!**_
 
 Check out how you can enhance your virtual team collaboration and how you can be most effective in home office in the following video!
 
