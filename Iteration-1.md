@@ -18,9 +18,8 @@ Before we're able to install the OS we had to create a image with Balena Etcher.
 In the next step we connected the Pi with the internet router via LAN-cable. After discovering the IP-adress  of the Pi in the router, we've set up the SSH connection to get the first time access to the PI.
 With Linux commands we've installed the Pi OS light. After this step we've connected the Pi via the local Wifi to ensure a more convinient usage.
 
-
-
-
+For further convinient usage of the Pi we've also installed Pip, Vim as well as Mosquitto. 
+The coding was almost performed in Atom and copied later to the file system of the Pi, to run the script.
 
 ## Code versions
 After everything was set up, the development team was able to start with the first code versions.
