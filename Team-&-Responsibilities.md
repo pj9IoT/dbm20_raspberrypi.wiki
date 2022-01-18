@@ -3,7 +3,7 @@
 ![Team Members](https://user-images.githubusercontent.com/97826367/149750020-70e2cf0f-31f3-4521-a3b3-54d77a43065c.PNG)
 
 ## Responsibilities:
-* Philip Janouch: GitHub, Experimentation & Exploration, Exploration Test Setup, MVP
+* Philip Janouch: GitHub, Experimentation & Exploration, Exploration Test Setup, MVP, Perspectives
 * Catherine Tuschak: Video Edit, Elevator Pitch, Personas, Presentation Slides
 * Jonas Schweizer: Video Design, IoT Communication & Integration, Perspectives
 * Gereon Nürnberger: GitHub, Embedding, Perspectives
