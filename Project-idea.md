@@ -1,4 +1,4 @@
-The goal of the project was to make everyday office life more pleasant and easier for the individual - **_Helpy_** - the smart office solution.
+The goal of the project was to make everyday office life more pleasant and easier for the individual with **_Helpy_** - the smart office solution.
 In the following the problem, solution and MVP will be described.
 
 ## Problem:​
