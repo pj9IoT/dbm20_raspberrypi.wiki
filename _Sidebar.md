@@ -30,5 +30,5 @@
 
 # Materials
 
-* [Video](https://github.com/pjanouch/dbm20_raspberrypi/wiki/Video)
+* [Video](https://github.com/pj9IoT/dbm20_raspberrypi/wiki/Video-Helpy)
 * [Presentation](https://github.com/pjanouch/dbm20_raspberrypi/wiki/Presentation)
