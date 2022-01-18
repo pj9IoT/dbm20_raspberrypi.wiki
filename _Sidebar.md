@@ -19,7 +19,6 @@
 * [Personas](https://github.com/pjanouch/dbm20_raspberrypi/wiki/Personas)
 * [Value Proposition Canvas](https://github.com/pjanouch/dbm20_raspberrypi/wiki/VPC)
 * [Elevator Pitch](https://github.com/pj9IoT/dbm20_raspberrypi/wiki/Elevator-Pitch)
-* [Perspectives](https://github.com/pj9IoT/dbm20_raspberrypi/wiki/Perspectives-for-further-development)
 
 # Process (Prototype & Implementation)
 
@@ -27,6 +26,7 @@
 * [Iteration 1](https://github.com/pjanouch/dbm20_raspberrypi/wiki/Iteration-1)
 * [Iteration 2](https://github.com/pj9IoT/dbm20_raspberrypi/wiki/Iteration-2)
 * [Iteration 3](https://github.com/pj9IoT/dbm20_raspberrypi/wiki/Iteration-3)
+* [Perspectives](https://github.com/pj9IoT/dbm20_raspberrypi/wiki/Perspectives-for-further-development)
 
 # Materials
 
