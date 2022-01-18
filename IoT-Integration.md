@@ -23,7 +23,7 @@ There are three types of message exchange pattern that smart devices can use for
 * **Request/Response** - connects a set of clients to a set of services
 
 In the current status of Helpy the message exchange pattern would be **Push**. Helpy is pushing the outcome to the user or showing the message on the sensehat as the information output.
-In case of further enhance and connection of the smart solution Helpy to a MQTT Broker the message exchange pattern would be set to Publish/Subscribe, where more team members can publish and subscribe to the broker in order to give or get information on certain topics or use cases. 
+In case of further enhance and connection of the smart solution _**Helpy**_ to a MQTT Broker the message exchange pattern would be set to Publish/Subscribe, where more team members can publish and subscribe to the broker in order to give or get information on certain topics or use cases. 
 
 
 ### Data transfer:
