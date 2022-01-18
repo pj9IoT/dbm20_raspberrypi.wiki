@@ -18,8 +18,7 @@ in ein Ding im Zusammenhang mit den Routinen.
 
 **Reactive Environment**
 
-Smart Environments consist of a certain space which got enhanced by embedded systems like sensors and other smart objects connected via a network. Users in reactive environment have the possibility to define actions on which smart objects are going to react. 
-https://github.com/pj9IoT/dbm20_raspberrypi/wiki/Reactive-Room
+Smart Environments consist of a certain space which got enhanced by embedded systems like sensors and other smart objects connected via a network. Users in reactive environment have the possibility to define actions on which smart objects are going to react. [Reactive Room](https://github.com/pj9IoT/dbm20_raspberrypi/wiki/Reactive-Room)
 
 **Perspective**
 
