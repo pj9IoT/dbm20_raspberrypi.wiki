@@ -17,10 +17,10 @@ As soon as the Raspberry Pi is supplied with power, the script starts and one pi
 
 The state can be changed at any time by operating the joystick in a different direction.
  
-There are fixed time intervals for each of the ventilation and drinking reminders. After the ventilation reminder interval (60 minutes) has expired, the display flashes red and white, shows a ticker "AIR!" and then displays a sad smiley. If you want to follow the ventilation reminder, you can start the ventilation countdown (5 minutes) by pressing the joystick to the right. After the airing countdown, the display turns blue, shows the ticker "Airing completed" and a laughing smiley. The ventilation reminder interval is reset. 
-If you do not want to follow the ventilation reminder, press the joystick to the left. This will ignore the ventilation reminder and display a ticker "Ignore". The ventilation reminder interval is reset again. 
+There are fixed time intervals for each of the ventilation and drinking reminders. After the ventilation reminder interval (60 minutes) has expired, the shows a blue exclamation mark followed by a ticker "AIR!". If you want to follow the ventilation reminder, you can start the ventilation countdown (5 minutes) by pressing the joystick to the right. After the airing countdown, the display shows a ticker "Airing completed" followed by a smiling smiley. After that, the ventilation reminder interval is reset. 
+If you do not want to follow the ventilation reminder, press the joystick to the left. This will ignore the ventilation reminder and display a ticker "Ignore". The ventilation reminder interval is reset again.
 
-The drinking reminder proceeds similarly. After the drinking interval (20 minutes) has elapsed, the display flashes red and white, followed by a ticker "DRINK!" and a sad smiley. By pressing the joystick to the left, the alarm can be ignored, the ticker "Ignore" appears. If the joystick is pressed to the right, the ticker "Drink!" appears and a laughing smiley is displayed. 
+The drinking reminder proceeds similarly. After the drinking interval (20 minutes) has elapsed, the display shows a blue exclamation mark, followed by a ticker "DRINK!" and a sad smiley. By pressing the joystick to the left, the alarm can be ignored, the ticker "Ignore" appears. If the joystick is pressed to the right, the ticker "Drink!" appears and a smiling smiley is displayed. 
 In both cases, the drink reminder interval is reset. 
 
-When checking the air quality, the air humidity is also measured. If a humidity of >68% or <43% is measured, the user is also prompted to ventilate. The alarm and operation is identical to the regular ventilation reminder.
+When checking the air quality, the air humidity is also measured. If a humidity is measured higher than 68% or lower then 43%, the user is also prompted to ventilate. The alarm and operation is identical to the regular ventilation reminder.
