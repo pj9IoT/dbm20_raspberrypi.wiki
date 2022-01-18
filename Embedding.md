@@ -21,7 +21,7 @@ Therefore, the Helpy MVP is currently not embedded into an object since the Rasp
 
 ## Embedding in a thing affecting the routine 
 
-**Perspective: Embedding _Helpy_ in a thing affecting the routine
+**Perspective: Embedding _Helpy_**
 
 Embedding _Helpy_ into a thing...
 
