@@ -35,3 +35,7 @@ Reason: The sensor is getting too warm already only because of the normal usage 
 https://github.com/pj9IoT/dbm20_raspberrypi/blob/main/v1.2%20-%20MQTT_HiveMQ_try.py
 
 This version was a try to connect one device with another device. It worked for an easy connection in the wifi network at home. We did not further developped this function because we decided to focus on the main MVP functions, starting with the next version in iteration 2.
+
+
+**References**
+> Digital Business Management, Module IoT, 05 IoT Anwendungen, Page 25
