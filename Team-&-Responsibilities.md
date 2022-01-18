@@ -5,7 +5,7 @@
 ## Responsibilities:
 * Philip Janouch: GitHub, Experimentation & Exploration, Exploration Test Setup, MVP
 * Catherine Tuschak: Video Edit, Elevator Pitch, Personas, Presentation Slides
-* Jonas Schweizer: Video Design, Communication Behavior
+* Jonas Schweizer: Video Design, IoT Communication & Integration
 * Gereon Nürnberger: GitHub, Embedding 
 * Julia Luz: Value Proproposition Canvas, Reactive Room, Media Disruptions, Design Principles 
 * Wolfram Schädler: Experimentation & Exploration, Exploration Test Setup, MVP
