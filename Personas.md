@@ -8,8 +8,8 @@ Already at the beginning of a project it is important to have a concrete idea ab
 
 
 **References**
-> Selbstbewusstes lächelndes mädchen, junger profi, der optimistisch aussieht | Kostenlose Foto (freepik.com)
+> https://de.freepik.com/fotos-kostenlos/nahaufnahme-des-laechelnden-attraktiven-jungen-geschaeftsmannes-traegt-weisses-hemd-im-buero_10625684.htm?query=persona
 
-> Nahaufnahme des lächelnden attraktiven jungen geschäftsmannes trägt weißes hemd im büro | Kostenlose Foto (freepik.com)
+> https://de.freepik.com/fotos-kostenlos/selbstbewusstes-laechelndes-maedchen-junger-profi-der-optimistisch-aussieht_10293748.htm#query=persona&position=6&from_view=search
 
 > https://www.romanpichler.com/tools/
