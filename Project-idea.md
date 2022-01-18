@@ -1,4 +1,4 @@
-The goal of the project was to make everyday office life more pleasant and easier for the individual.
+The goal of the project was to make everyday office life more pleasant and easier for the individual. In the following the problem, solution and MVP will be described.
 
 ## Problem:​
 * Missing balance in (Home-)Office​
