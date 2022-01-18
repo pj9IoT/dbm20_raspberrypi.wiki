@@ -29,9 +29,9 @@ In case of further enhance and connection of the smart solution Helpy to a MQTT 
 ### Data transfer:
 
 There are three types of data transport:
-* Streaming
-* Bulk
-* Sporadically
+* **Streaming**
+*** Bulk**
+*** Sporadically**
 
 Data transfer is done **sporadically** in case the user is performing an action on the raspberry pi as the IoT device or the measures indicate something on the sensehat and request the user to take action.  
 
