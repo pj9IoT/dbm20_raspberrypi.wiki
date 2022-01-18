@@ -11,7 +11,7 @@ The objects in the IoT become smart objects by embedding computers or sensors ca
 
 ## Embedding in the _Helpy_ MVP
 
-In our _Helply_ MVP the Raspberry PI is embedded into the environment (reactive room), e.g. measuring the air humidity in the room and providing data. If the air humidity is above  68%  or below 43% _Helpy_ reacts with a notification reminding the user to adjust the humidity and leading to a change in the user´s routine.
+In our _Helply_ MVP the Raspberry PI is embedded into the environment (reactive room), e.g. measuring the air humidity in the room and providing data. If the air humidity is above  68%  or below 43% _Helpy_ reacts with a notification reminding the user to adjust the humidity and leading to a change in the user´s routine. (see [Reactive Room](https://github.com/pj9IoT/dbm20_raspberrypi/wiki/Reactive-Room) for more information)
 
 The second use case (drinking/ventilation) is time based while the third use case currently requires an interaction with the Raspberry PI.
 
@@ -23,7 +23,7 @@ Therefore, the Helpy MVP is currently not embedded into an object since the Rasp
 
 **Reactive Environment**
 
-Smart Environments consist of a certain space which got enhanced by embedded systems like sensors and other smart objects connected via network. Users in reactive environment have the possibility to define actions on which smart objects are going to react. [Reactive Room](https://github.com/pj9IoT/dbm20_raspberrypi/wiki/Reactive-Room)
+Smart Environments consist of a certain space which got enhanced by embedded systems like sensors and other smart objects connected via network. Users in reactive environment have the possibility to define actions on which smart objects are going to react. 
 
 **Perspective**
 
