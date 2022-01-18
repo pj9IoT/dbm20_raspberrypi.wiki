@@ -45,5 +45,4 @@ Datentransport = Sporadisch  Daten kommen in zufälligen Intervallen  Es w
 **References:**
 
 > https://www.networkworld.com/article/2165483/indirectly-connected-to-the-internet-of-things.html
-
 > https://en.wikipedia.org/wiki/Messaging_pattern
