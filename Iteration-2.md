@@ -9,13 +9,19 @@ After the first iteration the coding team decided to set up a team meeting to di
 After this decision the coding team started to develop the functions. These code versions can be found in the next versions as described below.
 
 
-### v1.3 - joystick_functions.py (https://github.com/pj9IoT/dbm20_raspberrypi/blob/main/v1.3%20-%20joystick_functions.py)
+### v1.3 - joystick_functions.py
+https://github.com/pj9IoT/dbm20_raspberrypi/blob/main/v1.3%20-%20joystick_functions.py
+
 as described above the team started with the joystick functions to change the color of the LED display related to the status of availability.
 
-### v1.4 - Reminder_functions.py (https://github.com/pj9IoT/dbm20_raspberrypi/blob/main/v1.4%20-%20Reminder_functions)
+### v1.4 - Reminder_functions.py
+https://github.com/pj9IoT/dbm20_raspberrypi/blob/main/v1.4%20-%20Reminder_functions
+
 in this version the first (easy) version of the reminder functions for drinking water and airing the room for better humidity and air quality.
 
-### v1.5 - functions_merged.py (https://github.com/pj9IoT/dbm20_raspberrypi/blob/main/v1.5%20-%20functions_merged.py)
+### v1.5 - functions_merged.py
+https://github.com/pj9IoT/dbm20_raspberrypi/blob/main/v1.5%20-%20functions_merged.py
+
 In v1.5 the first merge of all the needed functions was done. V1.5 was the hardest version to develop for the team. Especially to make sure all the functionalities needed from earlier versions are working in one single script. For finalizing the v1.5 we proceeded in iteration 3.
 
 
