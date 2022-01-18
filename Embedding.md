@@ -23,7 +23,7 @@ Therefore, the Helpy MVP is currently not embedded into an object since the Rasp
 
 **Perspective: Embedding _Helpy_**
 
-Embedding _Helpy_ into a thing would...
+Embedding _Helpy_ into a thing would... <<hier folgt noch ein Absatz von Gereon>>
 
 
 **Reactive Environment**
