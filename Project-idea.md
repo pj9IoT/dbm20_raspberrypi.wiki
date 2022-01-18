@@ -9,14 +9,15 @@
 * Easy and visible adjustment of availability status 
 
 ## MVP:
-### Status Information   ​
-* Steering with Joystick​
-* Output of color logics depending on status​
+### Availability status   ​
+* Steering via Joystick​
+* Output of colour logics depending on status​
 
-### Reminder function for drinking
-* Time based reminder, smiley and text​
-
-### Reminder function for good air quality​
-* Ventialte when > 68%/< 43%​
-* Show countdown of 5 minutes
+### Drinking reminder:
 * Time based reminder
+* Output: 😃 and text​
+
+### Ventilation reminder
+* Ventialte when air humidity > 68%/< 43%​
+* Time based reminder
+* Output: countdown of 5 minutes and 😃 
