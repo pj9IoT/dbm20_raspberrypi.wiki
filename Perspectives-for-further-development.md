@@ -1,5 +1,3 @@
->In this chapter...
-
 # Multiple _Helpy's_ - communication via MQTT Broker
 
 To further enhance our smart office solution Helpy we have the opportunity to connect multiple raspberry pi's via a **MQTT Broker** (Message Queuing Telemetry Transport), such as **Hive MQ**, hosted on AWS Cloud. In this case devices and systems can be integrated remotely in a star topology, where the MQTT Broker represents the star and the central instance, **managing all request** and **forwarding of messages**, reducing the effort of administration and programming effort to a minimum.
