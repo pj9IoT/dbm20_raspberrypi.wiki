@@ -1,6 +1,7 @@
 
-## Welcome to the IoT Semester Project 2021/22 
-@ Hermann Hollerith Zentrum. We are students and will be graduating with a Master's degree in Digital Business Management from Reutlingen University.
+## Welcome to our IoT Semester Project 2021/22 @ [Herman Hollerith Zentrum](https://www.hhz.de/home/). 
+
+We are students and will be graduating with a Master's degree in Digital Business Management from [Reutlingen University](https://www.reutlingen-university.de/home/).
 
 This is our smart office solution _**Helpy!**_
 
