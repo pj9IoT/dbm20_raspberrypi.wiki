@@ -27,7 +27,7 @@ After everything was set up, the development team was able to start with the fir
 Since the development is a team of 3 people with two hardware devices we also used the free sense hat emulator: https://trinket.io/sense-hat
 
 ### v1.0 - IoTlikeaHHZ.py
-https://github.com/pj9IoT/dbm20_raspberrypi/blob/main/v1.0%20-%20IoTlikeaHHZ
+[Code V 1.0](https://github.com/pj9IoT/dbm20_raspberrypi/blob/main/v1.0%20-%20IoTlikeaHHZ)
 
 In our first try we started to show a message on the LED display of the sense hat.
 
