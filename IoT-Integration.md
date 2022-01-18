@@ -2,6 +2,12 @@
 
 ## Communication:
 
+The raspberry pi has a Wlan module which makes it capable of connecting to the internet. It is a **direct communication** of the IoT device (raspberry pi with sensehat) which is connected directly with the local network (gateway = WLAN router) and through that local host to the computer as well. 
+In case of further enhance the smart solution Helpy there would be a IoT platform in addition (MQTT Broker)
+
+
+
+
 Indirekte Anbindung (IoT Gerät ist nicht internet-fähig)  Gateway mit IoT Gerätespezifischer Kommunikationsschnittstelle und IoT Plattform Schnittstelle​
 Push: Sender initiiert den Nachrichtenaustausch  Stellt die Nachricht zur Verfügung, überlässt es einer anderen Instanz, die Nachricht an den/die Empfänger auszuliefern  Informiert zuerst bekannte / unbekannt Empfänger, dass Nachrichtenaustausch
 
