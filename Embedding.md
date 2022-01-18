@@ -17,15 +17,18 @@ The second use case (drinking/ventilation) is time based while the third use cas
 
 Therefore, the Helpy MVP is currently not embedded into an object since the Raspberry PI is the computer/sensor and a smart object at the same time. Therefore, embedding the Raspberry PI into an object (e.g. the office table) is a perspective which is not implemented in the MVP yet.
 
->A requirement for embedding _Helpy_ appropiatly into an object is the communication via internet in order to connect multiple _Helpy´s_. Since _Helpy_ is communicating via local host in our MVP the communication via MQTT broker is a perspective for a further iteration. (also see [Perspectives](https://github.com/pj9IoT/dbm20_raspberrypi/wiki/Perspectives-for-further-development) for more information)
+>A requirement for embedding _Helpy_ appropiatly into a thing is the communication via internet in order to connect multiple _Helpy´s_. Since _Helpy_ is communicating via local host in our MVP the communication via MQTT broker is a perspective for a further iteration. (also see [Perspectives](https://github.com/pj9IoT/dbm20_raspberrypi/wiki/Perspectives-for-further-development) for more information)
 
 ## Embedding in a thing affecting the routine 
 
+**Perspective: Embedding _Helpy_ in a thing affecting the routine
+
+Embedding _Helpy_ into a thing...
+
+
 **Reactive Environment**
 
-Smart Environments consist of a certain space which got enhanced by embedded systems like sensors and other smart objects connected via network. Users in reactive environment have the possibility to define actions on which smart objects are going to react. 
-
-**Perspective**
+Smart environments consist of a certain space which got enhanced by embedded systems like sensors and other smart objects connected via a network. Users in reactive environments have the possibility to act on which smart objects are going to react. The users action in the environment triggers the environment interpreting the action, which allows the user to take shortcuts (e.g. room temperature to low, automatically adjust the thermostat). This is affecting the routine in a positive way by saving time for the user and helping him to stay healthy without leaving the context.
 
 ***
 
