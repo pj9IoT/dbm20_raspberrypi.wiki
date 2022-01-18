@@ -18,6 +18,8 @@ In order to this knowledge, we created _Helpy_ - the smart office solution. Acco
 
 ![FleischFormel_Helpy+Explenation](https://user-images.githubusercontent.com/96056780/149791091-37a1ad32-a623-4850-b1d0-cc10c00f9c59.png)
 
+Source graphic: _Own graphic - referring to Digital Business Management, Module IoT, The Internet of Things‐Products‐Services Logic, Page 8_
+
 ### Main media disruptions fixed by _Helpy_:
 * Availability status is immediately visible via LED signs according to predefined color logic 
 * Room "reacts" automatically via LED sign and requests ventilation if air quality is poor
