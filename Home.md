@@ -11,7 +11,7 @@ This is our smart office solution _**Helpy!**_
 ***
 
 
-** Get in touch with the Herman Hollerith Zentrum and Reutlingen University via Social Media:
+## Get in touch with the Herman Hollerith Zentrum and Reutlingen University via Social Media:
 
 [![Web](https://user-images.githubusercontent.com/93077846/149950216-3cc33a7b-60bc-45da-9a75-ffc879a8b133.png)](https://www.hhz.de/home/)
 [![LinkedIn](https://user-images.githubusercontent.com/93077846/149950215-54a807c1-9bcb-4911-9c76-896ec8ed9b64.png)](https://www.linkedin.com/company/17881007)
