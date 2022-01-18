@@ -24,11 +24,12 @@ the operating mode is about the communication infrastructure which contains the 
 The raspberry pi is connected via Wifi to the local network (base as access point). For Wifi there is usually a standard of IEEE-802.11(b) with a frequency band of 2.4 GHz. In case of low band width there can be some interference due to other sources with interference at same band width (2,4 GHz), making the local network the single point of failure absolutely crucial for this smart home solution Helpy.
 
 
-References:
+**References:**
 
 
 > https://www.patton.com/solution/iot-communications/
-https://jankarres.de/2014/02/raspberry-pi-ssh-verbindung-aufbauen-und-ssh-verwenden/
+
+> https://jankarres.de/2014/02/raspberry-pi-ssh-verbindung-aufbauen-und-ssh-verwenden/
 
 
 
