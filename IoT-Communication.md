@@ -28,6 +28,7 @@ The raspberry pi is connected via Wifi to the local network (base as access poin
 
 
 > https://www.patton.com/solution/iot-communications/
+
 > https://jankarres.de/2014/02/raspberry-pi-ssh-verbindung-aufbauen-und-ssh-verwenden/
 
 
