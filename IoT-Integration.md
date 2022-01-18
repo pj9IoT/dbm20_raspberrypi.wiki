@@ -18,10 +18,16 @@ Source graphic: Own graphic - referring to Digital Business Management, Module I
 ### Message exchange pattern:
 
 There are three types of message exchange pattern that smart devices can use for exchanging information:
-* Push/Pull
-* Publish/Subscribe
-* Request/Response
+* Push/Pull - connects nodes in a fan-out / fan-in pattern that can have multiple steps, and loops
+* Publish/Subscribe - connects a set of publishers to a set of subscribers
+* Request/Response - connects a set of clients to a set of services
 
+
+Publisher = sender of messages, recipients are not directly named Subscriber = potential recipients who specify which messages they want to receive How it works Messages are characterized in classes Publisher and subscriber classify their messages according to these classes Exchange takes place via a shared message queue (Msg. Queue)
+Publishers and subscribers register with a message broker Delivery addresses Specification of the classes they are interested in
+Message Broker = MQTT Broker
+
+Translated with www.DeepL.com/Translator (free version)
 
 Push: Sender initiiert den Nachrichtenaustausch  Stellt die Nachricht zur Verfügung, überlässt es einer anderen Instanz, die Nachricht an den/die Empfänger auszuliefern  Informiert zuerst bekannte / unbekannt Empfänger, dass Nachrichtenaustausch
 
@@ -39,3 +45,5 @@ Datentransport = Sporadisch  Daten kommen in zufälligen Intervallen  Es w
 **References:**
 
 > https://www.networkworld.com/article/2165483/indirectly-connected-to-the-internet-of-things.html
+
+> https://en.wikipedia.org/wiki/Messaging_pattern
