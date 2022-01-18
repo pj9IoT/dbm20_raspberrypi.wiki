@@ -13,12 +13,13 @@ The objects in the IoT become smart objects by embedding computers or sensors ca
 
 In our _Helply_ MVP the Raspberry PI is embedded into the environment (reactive room), e.g. measuring the air humidity in the room and providing data. If the air humidity is above  68%  or below 43% _Helpy_ reacts with a notification reminding the user to adjust the humidity and leading to a change in the user´s routine.
 
-_Helpy is currently not embedded into an object since the Raspberry PI is the computer/sensor and a smart object at the same time. Therefore, embedding the Raspberry PI into an object (e.g. the office table) is a perspective which is not implemented in the MVP yet.
+The second use case (drinking/ventilation) is time based while the third use case currently requires an interaction with the Raspberry PI.
+
+Therefore, the Helpy MVP is currently not embedded into an object since the Raspberry PI is the computer/sensor and a smart object at the same time. Therefore, embedding the Raspberry PI into an object (e.g. the office table) is a perspective which is not implemented in the MVP yet.
 
 >A requirement for embedding _Helpy_ appropiatly into an object is the communication via internet in order to connect multiple _Helpy´s_. Since _Helpy_ is communicating via local host in our MVP the communication via MQTT broker is a perspective for a further iteration.
 
 ## Embedding in a thing affecting the routine 
-in ein Ding im Zusammenhang mit den Routinen. 
 
 **Reactive Environment**
 
