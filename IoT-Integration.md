@@ -2,12 +2,17 @@
 
 ### Communication:
 
-The raspberry pi has a Wlan module which makes it capable of connecting to the internet. It is a **direct communication** of the IoT device (raspberry pi with sensehat) which is connected directly with the local network (gateway = WLAN router) and through that local host to the computer as well. 
+There are two types of connections that smart devices things use to connect to the Internet: 
+
+1. Direct, where the smart device can talk as a client in more-or-less real time to whatever remote online application or a serve
+2. Indirect, where communication to the IoT is mediated by some method other than IP.
+
+The raspberry pi has a Wlan module which makes it capable of connecting to the internet. It is a **direct communication** of the IoT device (raspberry pi with sensehat) which is connected directly via IP with the local network (gateway = WLAN router) and through that local host to the computer as well. 
 In case of further enhance the smart solution Helpy there would be a IoT platform in addition (MQTT Broker).
 
 ![IoT Integration](https://user-images.githubusercontent.com/97231459/149945066-2ff553b4-2f92-4bf7-97ad-906ce25af1c6.jpg)
 
-
+Source graphic: Own graphic - referring to Digital Business Management, Module IoT, 08 IoT Platforms
 
 
 Indirekte Anbindung (IoT Gerät ist nicht internet-fähig)  Gateway mit IoT Gerätespezifischer Kommunikationsschnittstelle und IoT Plattform Schnittstelle​
