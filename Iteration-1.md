@@ -9,7 +9,7 @@ Bootstrapping:
 The development team furthermore decided to divide the development process into 3 iterations.
 
 
-## Eingesetzte Technologien und Services und deren Zusammenspiel
+## Technologies and services used and their interaction
 
 First of all we started with the composition of the Raspberry Pi 4 and the installtion of the Sense Hat at the top of the Pi. It was really simple to mount it with four screws.
 After the hardware installation we've downloaded the Pi OS light at the following website: https://www.raspberrypi.com/software/ 
