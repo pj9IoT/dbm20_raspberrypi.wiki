@@ -21,9 +21,9 @@ In order to this knowledge, we created _Helpy_ - the smart office solution. Acco
 Source graphic: _Own graphic - referring to Digital Business Management, Module IoT, The Internet of Things‐Products‐Services Logic, Page 8_
 
 ### Main media disruptions fixed by _Helpy_:
-* Availability status is immediately visible via LED signs according to predefined color logic 
+* Availability status is immediately visible via LED signs according to predefined colour logic 
 * Room "reacts" automatically via LED sign and requests ventilation if air quality is poor
-* Automated timer with reminder function for drinking
+* Automated timer with reminder function for drinking and ventilation
 
 **References**
 > Fleisch, E. (2010, January). What is the Internet of Things? An Economic Perspective. Auto-ID Labs White Paper
