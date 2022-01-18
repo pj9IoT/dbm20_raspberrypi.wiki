@@ -26,6 +26,7 @@ The raspberry pi is connected via Wifi to the local network (base as access poin
 
 References:
 
+
 > https://www.patton.com/solution/iot-communications/
 
 
