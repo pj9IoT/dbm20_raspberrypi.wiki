@@ -30,6 +30,5 @@
 
 # Materials
 
-* [Code](https://github.com/pjanouch/dbm20_raspberrypi/wiki/Code)
 * [Video](https://github.com/pjanouch/dbm20_raspberrypi/wiki/Video)
 * [Presentation](https://github.com/pjanouch/dbm20_raspberrypi/wiki/Presentation)
