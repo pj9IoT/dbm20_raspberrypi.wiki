@@ -1,3 +1,5 @@
+The goal of the project was to make everyday office life more pleasant and easier for the individual.
+
 ## Problem:​
 * Missing balance in (Home-)Office​
 * Less drinking and bad air quality​
