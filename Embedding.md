@@ -11,8 +11,7 @@ The objects in the IoT become smart objects by embedding computers or sensors ca
 
 ## Embedding in the _Helpy_ MVP
 
-In our _Helply_ MVP the Raspberry PI is embedded into the environment (reactive room), e.g. measuring the air humidity in the room and providing data.
-If the air humidity is above  68%  or below 43% _Helpy_ reacts with a notification reminding the user to adjust the humidity and leading to a change in the user´s routine.
+In our _Helply_ MVP the Raspberry PI is embedded into the environment (reactive room), e.g. measuring the air humidity in the room and providing data. If the air humidity is above  68%  or below 43% _Helpy_ reacts with a notification reminding the user to adjust the humidity and leading to a change in the user´s routine.
 
 _Helpy is currently not embedded into an object since the Raspberry PI is the computer/sensor and a smart object at the same time. Therefore, embedding the Raspberry PI into an object (e.g. the office table) is a perspective which is not implemented in the MVP yet.
 
