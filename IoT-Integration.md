@@ -28,12 +28,12 @@ In case of further enhance and connection of the smart solution Helpy to a MQTT 
 
 ### Data transfer:
 
-Publisher = Sender von Nachrichten, Empfänger sind nicht direkt benannt Subscriber = potentielle Empfänger, die angeben, welche Nachrichten sie empfangen wollen Funktionsweise  Nachrichten werden in Klassen charakterisiert  Publisher und Subscriber klassifizieren ihre Nachrichten gemäß dieser Klassen  Austausch erfolgt über eine gemeinsame genutzte Nachrichtenschlange (Msg. Queue)​
-Publisher und Subscriber melden sich bei einem Message Broker an  Auslieferungsadressen  Angabe der Klassen, für die sie sich interessieren​
-Message Broker = MQTT Broker​
-Topic based  Nachrichten werden in benannte Themen unterteilt  Publisher senden Nachrichten unter diesem Thema in den entsprechenden Kanal der Msg. Queue (Publisher def. Thema)  Subscriber unter​
-Datentransport = Sporadisch  Daten kommen in zufälligen Intervallen  Es werden jeweils wenige Daten / Nachrichten ausgetauscht​
+There are three types of data transport:
+* Streaming
+* Bulk
+* Sporadically
 
+Data transfer is done **sporadically** in case the user is performing an action on the raspberry pi as the IoT device or the measures indicate something on the sensehat and request the user to take action.  
 
 **References:**
 
