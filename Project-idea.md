@@ -1,12 +1,12 @@
 ## Problem:​
 * Missing balance in (Home-)Office​
 * Less drinking and bad air quality​
-* Necessary to manually adjust status to show colleagues when available, absent or don’t want to be disturbed
+* Difficult to work concentrated due to regular interruptions by colleagues 
 
 ## Solution Approach:​
-* Reminder function to regular drink ​
-* Measurement of air quality to be reminded to ventilate​
-* Easy and visible adjustment of status 
+* Reminder function to drink regularly ​
+* Measurement of air quality and reminder function for regular ventilation 
+* Easy and visible adjustment of availability status 
 
 ## MVP:
 ### Status Information   ​
