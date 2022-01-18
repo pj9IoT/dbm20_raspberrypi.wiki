@@ -3,9 +3,10 @@
 ## Overview of involved network and gateways
 
 ![Overview SSH](https://user-images.githubusercontent.com/97231459/149749073-cad604e7-424e-4867-a1c5-0297e459f0dc.jpg)
-### Network standards:
 
 Source graphic: Own graphic - referring to Digital Business Management, Module IoT, 03 IoT Communication
+
+### Network standards:
 
 Connection is realized via **SSH (Secure Shell)**. This is a encrypted network connection that can be used to connect to a remote device or a device within a network. We used SSH to call terminal/ command lines from the raspberry pi and to run the program. SSH is the protocol we can gain access to the scripted program from the computer via a local host and communicate with the raspberry pi. 
 Connection via our computer as a local host and the raspberry pi as our SSH client is done via **IP connection** over the **local network** and **Wifi** access. 
