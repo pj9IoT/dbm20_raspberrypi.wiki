@@ -35,6 +35,7 @@ There are three types of data transport:
 
 Data transfer is done **sporadically** in case the user is performing an action on the raspberry pi as the IoT device or the measures indicate something on the sensehat and request the user to take action.  
 
+
 **References:**
 
 > https://www.networkworld.com/article/2165483/indirectly-connected-to-the-internet-of-things.html
