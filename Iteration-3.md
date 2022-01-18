@@ -16,4 +16,4 @@ After the changes in v1.5.1 and smaller changes in v1.6 this is our final versio
 ### v1.7 - helpy_final.py
 [Code v1.7](https://github.com/pj9IoT/dbm20_raspberrypi/blob/main/v1.7%20-%20helpy_final)
 
-this is our final code version running on the device with the realistic time intervals for the drinking and airing reminder.
+This is our final code version running on the device with the realistic time intervals for the drinking and airing reminder.
