@@ -22,3 +22,6 @@ Popularized by Eric Ries the therm **MVP** is a development technique of the Lea
 * Ventialte when air humidity > 68%/< 43%​
 * Time based reminder
 * Output: countdown of 5 minutes and 😃 
+
+**References**
+> https://leanstartup.co/what-is-an-mvp/
