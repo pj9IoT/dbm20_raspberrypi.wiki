@@ -4,7 +4,7 @@
 
 ![Overview SSH](https://user-images.githubusercontent.com/97231459/149749073-cad604e7-424e-4867-a1c5-0297e459f0dc.jpg)
 
-Source graphic: Own graphic - referring to Digital Business Management, Module IoT, 03 IoT Communication
+Source graphic: _Own graphic - referring to Digital Business Management, Module IoT, 03 IoT Communication_
 
 ### Network standards:
 
