@@ -11,7 +11,7 @@ The raspberry pi has a Wlan module which makes it capable of connecting to the i
 In case of further enhance the smart solution Helpy there would be a IoT platform in addition (MQTT Broker).
 ![IoT Integration](https://user-images.githubusercontent.com/97231459/149945066-2ff553b4-2f92-4bf7-97ad-906ce25af1c6.jpg)
 
-Source graphic: Own graphic - referring to Digital Business Management, Module IoT, 08 IoT Platforms
+Source graphic: _Own graphic - referring to Digital Business Management, Module IoT, 08 IoT Platforms_
 
 
 
