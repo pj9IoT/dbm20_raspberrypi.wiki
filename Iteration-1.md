@@ -20,18 +20,18 @@ After everything was set up, the development team was able to start with the fir
 Since the development is a team of 3 people with two hardware devices we also used the free sense hat emulator: https://trinket.io/sense-hat
 
 ### v1.0 - IoTlikeaHHZ.py
-(https://github.com/pj9IoT/dbm20_raspberrypi/blob/main/v1.0%20-%20IoTlikeaHHZ)
+https://github.com/pj9IoT/dbm20_raspberrypi/blob/main/v1.0%20-%20IoTlikeaHHZ
 
 In our first try we started to show a message on the LED display of the sense hat.
 
 ### v1.1 - first_try.py
-(https://github.com/pj9IoT/dbm20_raspberrypi/blob/main/v1.1%20-%20first_try)
+https://github.com/pj9IoT/dbm20_raspberrypi/blob/main/v1.1%20-%20first_try
 
 After succesfully testing of the display we started to check the different sensors by implementing the status colors related to a movement of the dense hat (code version: v1.1 - first_try.py).
 In v1.1 we realized that some of the sensors are not usable for practical use cases. E.g. using the natural body temperature of a humans hand to change the color of the LED display.
 Reason: The sensor is getting too warm already only because of the normal usage of the device.
 
 ### v1.2 - MQTT_HiveMQ_try.py
-(https://github.com/pj9IoT/dbm20_raspberrypi/blob/main/v1.2%20-%20MQTT_HiveMQ_try.py)
+https://github.com/pj9IoT/dbm20_raspberrypi/blob/main/v1.2%20-%20MQTT_HiveMQ_try.py
 
 This version was a try to connect one device with another device. It worked for an easy connection in the wifi network at home. We did not further developped this function because we decided to focus on the main MVP functions, starting with the next version in iteration 2.
