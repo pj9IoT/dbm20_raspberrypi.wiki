@@ -5,7 +5,7 @@ The Sense Hat has various sensors, for example a thermometer, a speed sensor, a 
  
 The MVP is a handy helper named _Helpy_ that monitors essential factors such as the user's water balance and air quality and regularly reminds the user to take breaks for drinking and ventilation. Furthermore, the user's availability status can be communicated easily and clearly. In the MVP, the availability status is only displayed on the own _Helpy_. Perspectively, the status should be communicated through interfaces (p. e. Microsoft Teams). Additionally, seperate _Helpys_ would be able to exchange the availability status via MQTT broker. For more information, visit [Perspectives](https://github.com/pj9IoT/dbm20_raspberrypi/wiki/Perspectives-for-further-development).
 
-Advanced features such as coupling the presence status to applications like Microsoft Teams or Microsoft Outlook were not implemented in the MVP. The reason for this was functionalities such as monitoring air quality and water balance were given higher priority. 
+Advanced features such as coupling the presence status to applications like Microsoft Teams or Microsoft Outlook were not implemented in the MVP. The reason for this was that functionalities such as monitoring air quality and water balance were given higher priority. 
 
 ## Function Description
 The Raspberry Pi is primarily operated via the built-in joystick. Here, as with the arrow keys on a computer keyboard, the options "up", "down", "left" and "right" are available.
