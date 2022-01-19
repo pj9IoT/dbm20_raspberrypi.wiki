@@ -23,17 +23,17 @@ Therefore, the _Helpy_ MVP is currently not embedded into an object since the Ra
 
 **Perspective: Embedding _Helpy_**
 
-As described in the previous section, the embedding of _Helpy_ in an object represents a next iteration step in perspective. Our MVP already contains use cases that affect the routines of the user in the reactive environment (also see [Reactive Room](https://github.com/pj9IoT/dbm20_raspberrypi/wiki/Reactive-Room)). However, this effect could be amplified by embedding _Helpy_ in a thing. In the future, for example, _Helpy_ could be integrated into the desk using sensors to interpret the environment. 
+As described in the previous section, the embedding of _Helpy_ in an object represents a next iteration step in perspective. Our MVP already contains use cases that affect the routines of the user in the reactive environment (also see [Reactive Room](https://github.com/pj9IoT/dbm20_raspberrypi/wiki/Reactive-Room)). However, this effect could be amplified by embedding _Helpy_ in a thing. In the future _Helpy_ could be integrated into the desk using sensors to interpret the environment. 
 
-By embedding _Helpy_ into the desk, _Helpy_ could use vibrations triggered by typing on the keyboard on the desk to determine whether someone is busy at the moment and automatically set the availability in MS Teams to busy. This would allow the user to take shortcuts without having to interact directly with _Helpy_. Therefore, the thing (desk) becomes part of the work routine and interprets the office environment independently without the user having to operate the program. Thus, the user does not have to leave his context (e.g. switch between MS Word and MS Teams to change the status).
+By embedding _Helpy_ into the desk, _Helpy_ could, for example, use vibrations triggered by typing on the keyboard on the desk in order to determine whether someone is busy at the moment and automatically set the availability in MS Teams to busy. This would allow the user to take shortcuts without having to interact directly with _Helpy_. Therefore, the thing (desk) becomes part of the work routine and interprets the office environment independently without the user having to operate the program. Thus, the user does not have to leave his context (e.g. switch between MS Word and MS Teams to change the status).
 
 >Of course, various other use cases affecting the routines are conceivable through embedding _Helpy_.
 
 **Reactive Environment**
 
-An extended embedding into the environment could also be realized in perspective. 
+An extended embedding into the environment would also lead to changed routines in perspective. 
 
-Reactive environments consist of a certain space which got enhanced by embedded systems like sensors and other smart objects connected via a network. The environment is interpreting the user, which allows further shortcuts. (e.g. room temperature to low, automatically adjust the thermostat). Further embedding _Helpy_ into the environment therefore, would highly affecting the routines of the user.
+Reactive environments consist of a certain space which got enhanced by embedded systems like sensors and other smart objects connected via a network. The environment is interpreting the user, which allows further shortcuts. (e.g. room temperature to low, automatically adjust the thermostat). Further embedding _Helpy_ into the environment therefore, would highly affect the routines of the user as well.
 
 ***
 
