@@ -17,7 +17,7 @@ Our SSH connection via IP is realized between the SSH server (Computer as local 
 
 ### Operating mode:
 
-the operating mode is about the communication infrastructure which contains the principles and technologies that enable smart objects to communicate and exchange data. The operating mode Helpy smart office solution is infrastructure-orientated. The raspberry pi and the computer are connected via Wifi to a local network. This represents the access point for communication and data exchange between wireless devices. It is the local network as the base, connecting all devices (computer and raspberry pi with sensehat). 
+The operating mode is about the communication infrastructure which contains the principles and technologies that enable smart objects to communicate and exchange data. The operating mode Helpy smart office solution is infrastructure-orientated. The raspberry pi and the computer are connected via Wifi to a local network. This represents the access point for communication and data exchange between wireless devices. It is the local network as the base, connecting all devices (computer and raspberry pi with sensehat). 
 
 ### Physical properties:
 
