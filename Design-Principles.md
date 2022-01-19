@@ -1,6 +1,6 @@
 # **In Theory**
 
-The fundamental idea of IoT is to embed smart objects (devices with sensors and communication technologies) in our environment.
+The fundamental idea of IoT is to [embed](https://github.com/pj9IoT/dbm20_raspberrypi/wiki/Embedding) smart objects (devices with sensors and communication technologies) in our environment.
 
 We observed the following **three design principles** during the development of our IoT application:
 
