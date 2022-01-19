@@ -16,12 +16,12 @@ The office is equipped with sensors which measure and provide data. The office a
 ## The _Helpy_ rules system:
 ### 💨 Ventilation:
 * if air humidity > 68% / < 43% then ➡️ ventilation alarm
-* if time since last ventilation is > 60min then ➡️ ventilation alarm
+* if time since last ventilation is > 75min then ➡️ ventilation alarm
 * if ventialtion alaram is in progress and Joystick is pressed right then ➡️ countdown of 5min is started 
 * if ventialtion countdown is finished then ➡️ reset ventilation alarm and output smiley
 * if ventialtion alaram is in progress and Joystick is pressed left then ➡️ reset ventilation alarm
 ### 💧 Drinking:
-* if time since last drinking is > 20min then drinking alarm
+* if time since last drinking is > 60min then drinking alarm
 * if drinking alaram is in progress and Joystick is pressed right then ➡️ output smiley and reset drinking alarm 
 * if drinking alaram is in progress and Joystick is pressed left then ➡️ reset drinking alarm 
 ### 🚦 Availibilty status:
