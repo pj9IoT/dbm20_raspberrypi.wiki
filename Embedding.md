@@ -15,7 +15,7 @@ In our _Helply_ MVP the Raspberry PI is embedded into the environment (reactive 
 
 The second use case (drinking/ventilation) is time based while the third use case (available status) currently requires an interaction with the Raspberry PI.
 
-Therefore, the _Helpy_ MVP is currently not embedded into an object since the Raspberry PI is the computer/sensor and a smart object at the same time. Therefore, embedding the Raspberry PI into an object (e.g. the office table) is a perspective which is not implemented in the MVP yet.
+Therefore, the _Helpy_ MVP is currently not embedded into an object since the Raspberry PI is the computer/sensor and a smart object at the same time. Therefore, embedding the Raspberry PI into an object (e.g. the desk) is a perspective which is not implemented in the MVP yet.
 
 >A requirement for embedding _Helpy_ appropiatly into a thing is the communication via internet in order to connect multiple _Helpy´s_. Since _Helpy_ is communicating via local host in our MVP the communication via MQTT broker is a perspective for a further iteration. (also see [Perspectives](https://github.com/pj9IoT/dbm20_raspberrypi/wiki/Perspectives-for-further-development) for more information)
 
@@ -27,11 +27,13 @@ As described in the previous section, the embedding of _Helpy_ in an object repr
 
 By embedding _Helpy_ into the desk, _Helpy_ could use vibrations triggered by typing on the keyboard on the desk to determine whether someone is busy at the moment and automatically set the availability in MS Teams to busy. This would allow the user to take shortcuts without having to interact directly with _Helpy_. Therefore, the thing (desk) becomes part of the work routine and interprets the office environment independently without the user having to operate the program. Thus, the user does not have to leave his context (e.g. switch between MS Word and MS Teams to change the status).
 
->Of course, various other use cases are also conceivable through embedding _Helpy_, which would also affect the routines
+>Of course, various other use cases affecting the routines are conceivable through embedding _Helpy_.
 
 **Reactive Environment**
 
-Reactive environments consist of a certain space which got enhanced by embedded systems like sensors and other smart objects connected via a network. Users in reactive environments have the possibility to act on which smart objects are going to react. The users action in the environment triggers the environment interpreting the action, which allows the user to take shortcuts (e.g. room temperature to low, automatically adjust the thermostat). This is affecting the routine in a positive way by saving time for the user and helping him to stay healthy without leaving the context.
+An extended embedding into the environment could also be realized in perspective. 
+
+Reactive environments consist of a certain space which got enhanced by embedded systems like sensors and other smart objects connected via a network. The environment is interpreting the user, which allows further shortcuts. (e.g. room temperature to low, automatically adjust the thermostat). Further embedding _Helpy_ into the environment therefore, would highly affecting the routines of the user.
 
 ***
 
