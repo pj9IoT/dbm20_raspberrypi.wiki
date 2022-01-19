@@ -6,7 +6,7 @@ We observed the following **three design principles** during the development of 
 
 ### **Invisibility:**
 
-* Technology works in the background, i.e. the user does not use technology separately / not in addition to the object
+* Technology works in the background, e.g. the user does not use technology separately / not in addition to the object
 * No separate GUI
 
 ### **Manual override:**
@@ -17,7 +17,7 @@ We observed the following **three design principles** during the development of 
 ### **Feedback:**
 
 * Invisibility should not go so far that system states are no longer traceable
-* Invisible technology vs. traceability of behavior
+* Invisible technology vs. traceability of behaviour
 
 # **Our implementation @_Helpy_**
 
