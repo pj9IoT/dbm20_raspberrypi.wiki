@@ -6,7 +6,7 @@ A media disruption occurs when data needs to be transferred between systems manu
 
 In IoT, the combination of thing-based functions and IT-based services are combined to create a hybrid construct. By this way IoT bridges the gap between the physical and the digital world. 
 
-In the following we call it the "Fleisch Formula", according to Elgar Fleisch. 
+In the following we call it the "Fleisch Formula" according to Elgar Fleisch. 
 
 ![FleischFormel](https://user-images.githubusercontent.com/96056780/149791641-8fb84566-e3f3-43b1-927c-479b58e476fc.png)
 
