@@ -15,7 +15,7 @@ In our _Helply_ MVP the Raspberry PI is embedded into the environment (reactive 
 
 The second use case (drinking/ventilation) is time based while the third use case currently requires an interaction with the Raspberry PI.
 
-Therefore, the Helpy MVP is currently not embedded into an object since the Raspberry PI is the computer/sensor and a smart object at the same time. Therefore, embedding the Raspberry PI into an object (e.g. the office table) is a perspective which is not implemented in the MVP yet.
+Therefore, the _Helpy_ MVP is currently not embedded into an object since the Raspberry PI is the computer/sensor and a smart object at the same time. Therefore, embedding the Raspberry PI into an object (e.g. the office table) is a perspective which is not implemented in the MVP yet.
 
 >A requirement for embedding _Helpy_ appropiatly into a thing is the communication via internet in order to connect multiple _Helpy´s_. Since _Helpy_ is communicating via local host in our MVP the communication via MQTT broker is a perspective for a further iteration. (also see [Perspectives](https://github.com/pj9IoT/dbm20_raspberrypi/wiki/Perspectives-for-further-development) for more information)
 
