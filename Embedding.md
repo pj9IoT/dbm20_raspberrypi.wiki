@@ -7,7 +7,7 @@ Today the internet is getting extended and connections, communication, and inter
 As computers are getting cheaper, more performant and smaller in very short intervals, the integration into almost every part of our real world is possible. Today computers are embedded in objects of the real world without being directly perceived as computers anymore. Therefore, objects and processes can be controlled remotely without requiring an operating person on site which is leading to innovative use cases with changed work routines due to the use of IoT.
 
 The objects in the IoT become smart objects by embedding computers or sensors capturing the environment of the object and interactions with the object while the objects are still fully recognizable and usable in their original purpose. 
->The embedded computers enable the use of internet services, connecting the thing with the internet, other things and people. Therefore, the embedding takes not only place in the object itself but also highly effects routines in the use of the object.
+>Embedded computers enable the use of internet services, connecting the thing with the internet, other things and people. Therefore, the embedding takes not only place in the object itself but also highly effects routines in the use of the object.
 
 ## Embedding in the _Helpy_ MVP
 
