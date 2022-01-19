@@ -7,5 +7,5 @@ Check out how you can enhance your virtual team collaboration and how you can be
 **Video URL:** https://www.youtube.com/watch?v=BcuMmgXvzZk
 
 **Notes on the video:** 
-In the use case no. 1 "Status information", it is showed how the two colleagues notify each other about their availibility status. This function is not implemented in the MVP. In the MVP, the status information is only displayed on the own Helpy device. The functionality shown in the video should be implemented in a future release. For more information, visit [Perspectives](https://github.com/pj9IoT/dbm20_raspberrypi/wiki/Perspectives-for-further-development).
+In the use case no. 1 "Status information", it is showed how the two colleagues notify each other about their availibility status. This function is not implemented in the MVP. In the MVP, the status information is only displayed on the own _Helpy_ device. The functionality shown in the video should be implemented in a future release. For more information, visit [Perspectives](https://github.com/pj9IoT/dbm20_raspberrypi/wiki/Perspectives-for-further-development).
 
